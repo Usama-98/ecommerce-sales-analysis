@@ -106,7 +106,9 @@ def charts(r, rfm, retention):
     for i, (v, rr) in enumerate(zip(ch.avg_ltv, ch.repeat_rate_pct)):
         ax.text(v + 10, i, f"${v:,.0f}  ·  {rr:.0f}% repeat", va="center", fontsize=9)
     ax.set_xlim(0, ch.avg_ltv.max() * 1.35); ax.set_xlabel("Average customer lifetime value")
-    ax.set_title("Referral & Email customers are worth ~1.5× Paid Ads customers", loc="left", fontweight="bold")
+    ratio = ch.set_index("acquisition_channel").avg_ltv
+    ax.set_title(f"Referral customers are worth {ratio['Referral'] / ratio['Paid Ads']:.1f}× Paid Ads customers",
+                 loc="left", fontweight="bold")
     fig.savefig(FIG / "03_channel_ltv.png"); plt.close(fig)
 
     # 4. Discount impact
