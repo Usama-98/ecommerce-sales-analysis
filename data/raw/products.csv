@@ -1,0 +1,192 @@
+product_id,product_name,category,unit_price,unit_cost
+P1000,Electronics Item 1000,Electronics,231.43,183.8
+P1001,Electronics Item 1001,Electronics,432.64,367.41
+P1002,Electronics Item 1002,Electronics,848.43,679.76
+P1003,Electronics Item 1003,Electronics,536.25,454.08
+P1004,Electronics Item 1004,electronics,237.97,197.35
+P1005,Electronics Item 1005,Electronics,753.81,610.32
+P1006,Electronics Item 1006,Electronics,586.05,482.95
+P1007,Electronics Item 1007,Electronics,138.66,113.16
+P1008,Electronics Item 1008,Electronics,93.36,74.35
+P1009,Electronics Item 1009,Electronics,369.03,295.75
+P1010,Electronics Item 1010,Electronics,188.69,148.33
+P1011,Electronics Item 1011,Electronics,694.86,555.86
+P1012,Electronics Item 1012,Electronics,128.14,105.38
+P1013,Electronics Item 1013,Electronics,88.95,75.15
+P1014,Electronics Item 1014,Electronics,417.91,335.32
+P1015,Electronics Item 1015,Electronics,831.94,692.62
+P1016,Electronics Item 1016,electronics,196.11,161.24
+P1017,Electronics Item 1017,Electronics,126.55,107.14
+P1018,Electronics Item 1018,Electronics,253.0,212.43
+P1019,Electronics Item 1019,Electronics,404.73,333.71
+P1020,Electronics Item 1020,Electronics,600.29,483.58
+P1021,Electronics Item 1021,Electronics,170.39,135.64
+P1022,Electronics Item 1022,Electronics,561.07,464.62
+P1023,Electronics Item 1023,Electronics,160.76,129.71
+P1024,Electronics Item 1024,Electronics,112.2,94.43
+P1025,Electronics Item 1025,Electronics,81.44,65.1
+P1026,Home Item 1026,Home & Kitchen,97.37,60.49
+P1027,Home Item 1027,Home & Kitchen,134.9,88.46
+P1028,Home Item 1028,Home & Kitchen,74.3,52.04
+P1029,Home Item 1029,home & kitchen,20.7,12.97
+P1030,Home Item 1030,Home & Kitchen,56.45,36.18
+P1031,Home Item 1031,Home & Kitchen,129.06,81.45
+P1032,Home Item 1032,Home & Kitchen,71.2,45.69
+P1033,Home Item 1033,Home & Kitchen,35.28,25.25
+P1034,Home Item 1034,Home & Kitchen,51.25,35.36
+P1035,Home Item 1035,Home & Kitchen,47.34,28.43
+P1036,Home Item 1036,Home & Kitchen,28.97,20.62
+P1037,Home Item 1037,Home & Kitchen,33.11,22.48
+P1038,Home Item 1038,Home & Kitchen,96.57,62.0
+P1039,Home Item 1039,Home & Kitchen,136.11,85.34
+P1040,Home Item 1040,Home & Kitchen,47.06,28.52
+P1041,Home Item 1041,Home & Kitchen,23.99,17.2
+P1042,Home Item 1042,Home & Kitchen,19.32,11.96
+P1043,Home Item 1043,Home & Kitchen,55.01,38.37
+P1044,Home Item 1044,Home & Kitchen,61.42,42.91
+P1045,Home Item 1045,Home & Kitchen,106.39,69.96
+P1046,Home Item 1046,Home & Kitchen,43.82,29.7
+P1047,Home Item 1047,Home & Kitchen,88.35,59.14
+P1048,Home Item 1048,Home & Kitchen,19.19,13.5
+P1049,Home Item 1049,Home & Kitchen,224.59,133.14
+P1050,Home Item 1050,Home & Kitchen,107.41,73.34
+P1051,Home Item 1051,Home & Kitchen,229.23,140.05
+P1052,Home Item 1052,Home & Kitchen,112.73,74.07
+P1053,Home Item 1053,Home & Kitchen,32.26,22.79
+P1054,Home Item 1054,Home & Kitchen,190.08,124.73
+P1055,Home Item 1055,Home & Kitchen,26.51,17.95
+P1056,Home Item 1056,Home & Kitchen,76.53,53.21
+P1057,Home Item 1057,Home & Kitchen,167.01,102.51
+P1058,Home Item 1058,Home & Kitchen,113.54,74.88
+P1059,Home Item 1059,Home & Kitchen,87.61,55.92
+P1060,Home Item 1060,Home & Kitchen,93.35,66.11
+P1061,Home Item 1061,Home & Kitchen,48.32,34.51
+P1062,Fashion Item 1062,fashion,24.43,13.95
+P1063,Fashion Item 1063,Fashion,13.23,6.38
+P1064,Fashion Item 1064,Fashion,15.87,6.59
+P1065,Fashion Item 1065,Fashion,48.24,25.6
+P1066,Fashion Item 1066,Fashion,49.54,29.5
+P1067,Fashion Item 1067,Fashion,134.08,67.51
+P1068,Fashion Item 1068,Fashion,83.29,48.6
+P1069,Fashion Item 1069,Fashion,37.36,18.75
+P1070,Fashion Item 1070,Fashion,126.76,61.56
+P1071,Fashion Item 1071,Fashion,36.05,19.71
+P1072,Fashion Item 1072,Fashion,24.54,12.17
+P1073,Fashion Item 1073,Fashion,32.82,19.55
+P1074,Fashion Item 1074,Fashion,93.71,39.43
+P1075,Fashion Item 1075,Fashion,14.62,7.15
+P1076,Fashion Item 1076,Fashion,13.42,6.25
+P1077,Fashion Item 1077,Fashion,21.42,10.03
+P1078,Fashion Item 1078,Fashion,71.62,31.96
+P1079,Fashion Item 1079,Fashion,13.39,5.58
+P1080,Fashion Item 1080,Fashion,18.65,11.05
+P1081,Fashion Item 1081,Fashion,44.93,23.62
+P1082,Fashion Item 1082,Fashion,94.6,41.47
+P1083,Fashion Item 1083,Fashion,23.6,9.66
+P1084,Fashion Item 1084,Fashion,21.99,10.93
+P1085,Fashion Item 1085,Fashion,20.0,8.26
+P1086,Fashion Item 1086,Fashion,15.62,9.23
+P1087,Fashion Item 1087,Fashion,32.49,13.05
+P1088,Fashion Item 1088,Fashion,111.86,50.37
+P1089,Beauty Item 1089,Beauty,59.1,21.48
+P1090,Beauty Item 1090,Beauty,21.07,10.33
+P1091,Beauty Item 1091,Beauty,42.52,17.62
+P1092,Beauty Item 1092,Beauty,14.09,7.6
+P1093,Beauty Item 1093,Beauty,39.65,19.91
+P1094,Beauty Item 1094,Beauty,67.14,34.04
+P1095,Beauty Item 1095,Beauty,7.03,2.65
+P1096,Beauty Item 1096,Beauty,7.65,3.98
+P1097,Beauty Item 1097,Beauty,26.35,9.69
+P1098,Beauty Item 1098,Beauty,8.62,4.24
+P1099,Beauty Item 1099,Beauty,43.16,14.94
+P1100,Beauty Item 1100,Beauty,20.04,10.59
+P1101,Beauty Item 1101,Beauty,5.2,2.65
+P1102,Beauty Item 1102,Beauty,7.21,2.96
+P1103,Beauty Item 1103,Beauty,7.01,3.14
+P1104,Beauty Item 1104,Beauty,34.27,14.81
+P1105,Beauty Item 1105,beauty,8.7,3.33
+P1106,Beauty Item 1106,Beauty,36.34,14.44
+P1107,Beauty Item 1107,Beauty,7.19,3.83
+P1108,Beauty Item 1108,Beauty,65.44,30.92
+P1109,Beauty Item 1109,Beauty,11.52,5.21
+P1110,Beauty Item 1110,Beauty,31.42,10.99
+P1111,Beauty Item 1111,Beauty,11.06,3.94
+P1112,Beauty Item 1112,Beauty,5.36,2.35
+P1113,Beauty Item 1113,Beauty,29.0,15.56
+P1114,Beauty Item 1114,Beauty,7.38,3.45
+P1115,Beauty Item 1115,Beauty,72.85,31.24
+P1116,Beauty Item 1116,Beauty,66.44,25.45
+P1117,Beauty Item 1117,Beauty,18.27,7.08
+P1118,Beauty Item 1118,Beauty,5.25,2.81
+P1119,Beauty Item 1119,Beauty,49.85,19.18
+P1120,Beauty Item 1120,beauty,9.53,4.22
+P1121,Sports Item 1121,Sports,201.86,134.6
+P1122,Sports Item 1122,Sports,51.62,35.93
+P1123,Sports Item 1123,sports,53.73,35.49
+P1124,Sports Item 1124,Sports,201.71,138.35
+P1125,Sports Item 1125,Sports,31.52,22.5
+P1126,Sports Item 1126,sports,140.18,89.64
+P1127,Sports Item 1127,Sports,20.56,15.12
+P1128,Sports Item 1128,sports,89.02,64.57
+P1129,Sports Item 1129,Sports,177.42,124.95
+P1130,Sports Item 1130,Sports,23.08,14.45
+P1131,Sports Item 1131,Sports,24.63,17.43
+P1132,Sports Item 1132,Sports,23.77,17.33
+P1133,Sports Item 1133,sports,15.98,11.78
+P1134,Sports Item 1134,Sports,25.31,18.66
+P1135,Sports Item 1135,sports,88.14,57.9
+P1136,Sports Item 1136,Sports,48.78,34.31
+P1137,Sports Item 1137,Sports,68.0,42.98
+P1138,Sports Item 1138,Sports,192.06,141.82
+P1139,Sports Item 1139,Sports,25.84,18.44
+P1140,Sports Item 1140,Sports,31.66,21.24
+P1141,Sports Item 1141,Sports,52.2,38.51
+P1142,Sports Item 1142,Sports,45.94,31.1
+P1143,Sports Item 1143,Sports,20.34,12.96
+P1144,Sports Item 1144,Sports,17.53,10.97
+P1145,Sports Item 1145,Sports,20.19,12.84
+P1146,Sports Item 1146,Sports,224.11,138.64
+P1147,Sports Item 1147,sports,165.79,106.81
+P1148,Sports Item 1148,Sports,102.8,66.23
+P1149,Sports Item 1149,Sports,22.45,15.16
+P1150,Sports Item 1150,Sports,70.0,44.4
+P1151,Sports Item 1151,Sports,60.01,41.69
+P1152,Sports Item 1152,Sports,101.9,72.34
+P1153,Sports Item 1153,Sports,22.8,15.57
+P1154,Sports Item 1154,Sports,52.3,37.35
+P1155,Sports Item 1155,Sports,45.11,31.45
+P1156,Sports Item 1156,Sports,40.01,27.82
+P1157,Books Item 1157,Books,20.81,15.46
+P1158,Books Item 1158,Books,35.96,24.21
+P1159,Books Item 1159,Books,13.59,10.05
+P1160,Books Item 1160,Books,15.22,10.36
+P1161,Books Item 1161,Books,19.42,13.32
+P1162,Books Item 1162,Books,15.14,10.68
+P1163,Books Item 1163,Books,9.1,6.31
+P1164,Books Item 1164,books,7.62,5.32
+P1165,Books Item 1165,books,29.94,22.79
+P1166,Books Item 1166,Books,17.94,13.73
+P1167,Books Item 1167,Books,22.61,17.33
+P1168,Books Item 1168,Books,35.01,26.63
+P1169,Books Item 1169,Books,36.72,25.2
+P1170,Books Item 1170,Books,17.18,11.83
+P1171,Books Item 1171,Books,26.12,17.5
+P1172,Books Item 1172,books,8.47,6.01
+P1173,Books Item 1173,Books,6.09,4.31
+P1174,Books Item 1174,Books,7.14,5.09
+P1175,Books Item 1175,Books,16.44,11.9
+P1176,Books Item 1176,Books,14.82,10.23
+P1177,Books Item 1177,Books,26.35,19.0
+P1178,Books Item 1178,Books,17.4,11.69
+P1179,Books Item 1179,Books,6.41,4.89
+P1180,Books Item 1180,Books,6.0,4.21
+P1181,Books Item 1181,Books,11.94,8.23
+P1182,Books Item 1182,Books,20.19,14.91
+P1183,Books Item 1183,Books,32.38,22.36
+P1184,Books Item 1184,Books,8.78,6.46
+P1185,Books Item 1185,Books,9.61,7.29
+P1186,Books Item 1186,Books,6.8,4.56
+P1187,Books Item 1187,Books,12.43,9.11
+P1188,Books Item 1188,Books,22.8,16.28
+P1189,Books Item 1189,Books,35.03,24.12
+P1190,Books Item 1190,Books,13.55,9.94
