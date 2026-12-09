@@ -1,0 +1,153 @@
+{
+  "srm": {
+    "control_users": 45524,
+    "treatment_users": 45740,
+    "chi2": 0.51122,
+    "p_value": 0.47461,
+    "passed": true
+  },
+  "power": {
+    "baseline_cr": 0.04993,
+    "users_per_group": 45524,
+    "mde_relative_pct": 8.25515,
+    "users_needed_for_5pct_lift": 122288
+  },
+  "conversion": {
+    "control_cr": 0.04993,
+    "treatment_cr": 0.05415,
+    "abs_lift_pp": 0.42242,
+    "abs_ci_pp": [
+      0.13424,
+      0.7106
+    ],
+    "rel_lift_pct": 8.46031,
+    "rel_ci_pct": [
+      2.6119,
+      14.64204
+    ],
+    "p_value": 0.00407,
+    "n_control": 45524,
+    "n_treatment": 45740
+  },
+  "revenue_per_user": {
+    "control": 3.32509,
+    "treatment": 3.50038,
+    "diff": 0.17529,
+    "rel_lift_pct": 5.27179,
+    "boot_ci": [
+      -0.0247,
+      0.37393
+    ],
+    "welch_p": 0.08837
+  },
+  "aov": {
+    "control": 66.59542,
+    "treatment": 64.63765,
+    "rel_diff_pct": -2.9398,
+    "welch_p": 0.00461,
+    "mann_whitney_p": 0.02126
+  },
+  "logit": {
+    "treatment_odds_ratio_desktop": 1.00238,
+    "treatment_p_desktop": 0.95389,
+    "interaction_term": "C(variant, Treatment('control'))[T.treatment]:C(device)[T.mobile]",
+    "interaction_odds_ratio": 1.18668,
+    "interaction_p": 0.00436
+  },
+  "novelty": {
+    "weekly": [
+      {
+        "week": 1,
+        "rel_lift_pct": 13.9985,
+        "ci_low": 2.1491,
+        "ci_high": 27.2224,
+        "p_value": 0.0192
+      },
+      {
+        "week": 2,
+        "rel_lift_pct": 4.5438,
+        "ci_low": -6.4716,
+        "ci_high": 16.8566,
+        "p_value": 0.434
+      },
+      {
+        "week": 3,
+        "rel_lift_pct": 9.489,
+        "ci_low": -2.1584,
+        "ci_high": 22.523,
+        "p_value": 0.114
+      },
+      {
+        "week": 4,
+        "rel_lift_pct": 5.943,
+        "ci_low": -5.0948,
+        "ci_high": 18.2645,
+        "p_value": 0.3037
+      }
+    ],
+    "week1_lift_pct": 13.99849,
+    "steady_state_lift_pct": 6.61792,
+    "steady_state_ci_pct": [
+      -0.01535,
+      13.69126
+    ],
+    "steady_state_p": 0.0505,
+    "steady_mobile_lift_pct": 18.4414,
+    "steady_mobile_ci_pct": [
+      7.7237,
+      30.22544
+    ]
+  },
+  "impact": {
+    "annual_visitors_est": 1189691.42857,
+    "steady_rpu_diff": 0.12447,
+    "steady_rpu_diff_ci": [
+      -0.10045,
+      0.35224
+    ],
+    "annual_incremental_revenue": 148077.2948,
+    "annual_incremental_revenue_low": -119506.36868,
+    "annual_incremental_revenue_high": 419062.1872,
+    "mobile_only_annual_incremental": 260349.1204,
+    "mobile_only_annual_low": 68141.76521,
+    "mobile_only_annual_high": 444699.48144,
+    "mobile_rpu_lift_pct": 14.75842,
+    "desktop_rpu_lift_pct": -5.14595
+  },
+  "sql_funnel": [
+    {
+      "variant": "control",
+      "users": 45524,
+      "carts": 13986.0,
+      "checkouts": 6520.0,
+      "purchases": 2273.0,
+      "view_to_cart_pct": 30.72,
+      "cart_to_checkout_pct": 46.62,
+      "checkout_to_purchase_pct": 34.86,
+      "overall_conversion_pct": 4.99
+    },
+    {
+      "variant": "treatment",
+      "users": 45740,
+      "carts": 14205.0,
+      "checkouts": 6439.0,
+      "purchases": 2477.0,
+      "view_to_cart_pct": 31.06,
+      "cart_to_checkout_pct": 45.33,
+      "checkout_to_purchase_pct": 38.47,
+      "overall_conversion_pct": 5.42
+    }
+  ],
+  "sql_time_to_purchase": [
+    {
+      "variant": "control",
+      "buyers": 2273,
+      "median_minutes": 11.4
+    },
+    {
+      "variant": "treatment",
+      "buyers": 2477,
+      "median_minutes": 11.5
+    }
+  ]
+}

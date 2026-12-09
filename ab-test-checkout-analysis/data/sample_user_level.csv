@@ -1,0 +1,1001 @@
+user_id,assigned_at,variant,device,user_type,traffic_source,country,product_view,add_to_cart,begin_checkout,purchase,revenue,test_day
+700001,2024-09-28 21:02:22,treatment,mobile,returning,Paid Search,US,1,0,0,0,0.0,27
+700002,2024-09-19 04:08:38,control,desktop,new,Organic,US,1,0,0,0,0.0,18
+700003,2024-09-21 20:04:54,control,mobile,new,Social,US,1,1,0,0,0.0,20
+700004,2024-09-27 22:18:09,treatment,desktop,returning,Organic,UK,1,1,0,0,0.0,26
+700005,2024-09-18 15:50:22,control,desktop,new,Paid Search,CA,1,1,0,0,0.0,17
+700006,2024-09-23 20:14:28,treatment,desktop,new,Organic,UK,1,0,0,0,0.0,22
+700007,2024-09-25 17:38:41,treatment,mobile,new,Organic,AU,1,0,0,0,0.0,24
+700008,2024-09-08 14:03:27,control,mobile,new,Email,US,1,1,1,1,72.69,7
+700009,2024-09-03 07:03:32,control,mobile,new,Organic,US,1,0,0,0,0.0,2
+700010,2024-09-10 13:37:53,treatment,desktop,new,Organic,AU,1,1,1,0,0.0,9
+700011,2024-09-09 21:29:55,control,mobile,new,Paid Search,UK,1,0,0,0,0.0,8
+700012,2024-09-26 08:51:03,control,desktop,new,Organic,US,1,1,0,0,0.0,25
+700013,2024-09-27 10:49:43,control,desktop,new,Organic,AU,1,0,0,0,0.0,26
+700014,2024-09-02 03:19:59,treatment,mobile,new,Paid Search,US,1,0,0,0,0.0,1
+700015,2024-09-15 19:27:54,treatment,desktop,new,Social,US,1,1,1,0,0.0,14
+700016,2024-09-24 11:52:35,treatment,mobile,returning,Paid Search,CA,1,0,0,0,0.0,23
+700017,2024-09-05 17:13:35,treatment,desktop,returning,Direct,AU,1,0,0,0,0.0,4
+700018,2024-09-24 23:46:27,treatment,desktop,returning,Email,US,1,0,0,0,0.0,23
+700019,2024-09-05 07:26:35,control,mobile,returning,Organic,CA,1,0,0,0,0.0,4
+700020,2024-09-15 03:36:30,control,mobile,new,Email,US,1,0,0,0,0.0,14
+700021,2024-09-24 17:56:13,treatment,mobile,returning,Email,CA,1,0,0,0,0.0,23
+700022,2024-09-10 16:30:10,treatment,mobile,new,Organic,CA,1,0,0,0,0.0,9
+700023,2024-09-11 16:25:59,control,mobile,returning,Social,US,1,0,0,0,0.0,10
+700024,2024-09-09 16:28:16,treatment,mobile,new,Social,US,1,1,0,0,0.0,8
+700025,2024-09-22 21:29:59,control,mobile,returning,Email,US,1,1,0,0,0.0,21
+700026,2024-09-09 08:55:38,treatment,mobile,returning,Organic,US,1,0,0,0,0.0,8
+700027,2024-09-29 19:50:19,treatment,mobile,new,Organic,US,1,0,0,0,0.0,28
+700028,2024-09-14 18:20:37,control,mobile,returning,Social,US,1,0,0,0,0.0,13
+700029,2024-09-15 08:10:06,treatment,mobile,new,Social,US,1,0,0,0,0.0,14
+700030,2024-09-16 05:07:51,control,mobile,new,Organic,CA,1,0,0,0,0.0,15
+700031,2024-09-18 14:32:44,control,mobile,new,Organic,US,1,0,0,0,0.0,17
+700032,2024-09-17 18:31:13,control,desktop,new,Organic,US,1,1,0,0,0.0,16
+700033,2024-09-16 12:04:41,treatment,mobile,new,Organic,US,1,0,0,0,0.0,15
+700034,2024-09-29 16:44:49,control,mobile,new,Paid Search,US,1,0,0,0,0.0,28
+700035,2024-09-24 20:25:56,control,mobile,new,Social,US,1,0,0,0,0.0,23
+700036,2024-09-24 06:33:02,control,desktop,new,Paid Search,US,1,0,0,0,0.0,23
+700037,2024-09-21 16:22:58,treatment,mobile,returning,Organic,UK,1,1,1,0,0.0,20
+700038,2024-09-19 05:39:47,control,desktop,new,Organic,UK,1,0,0,0,0.0,18
+700039,2024-09-11 04:23:24,control,mobile,new,Organic,US,1,0,0,0,0.0,10
+700040,2024-09-29 16:16:57,control,desktop,new,Social,AU,1,0,0,0,0.0,28
+700041,2024-09-15 15:18:39,control,mobile,new,Email,CA,1,1,0,0,0.0,14
+700042,2024-09-08 19:36:31,treatment,mobile,new,Organic,AU,1,0,0,0,0.0,7
+700043,2024-09-25 10:30:35,control,desktop,returning,Paid Search,US,1,0,0,0,0.0,24
+700044,2024-09-06 13:41:45,treatment,mobile,new,Social,US,1,0,0,0,0.0,5
+700045,2024-09-26 20:16:37,control,desktop,new,Organic,UK,1,1,1,0,0.0,25
+700046,2024-09-19 10:07:06,control,mobile,new,Email,US,1,0,0,0,0.0,18
+700047,2024-09-05 23:31:55,treatment,mobile,returning,Email,US,1,0,0,0,0.0,4
+700048,2024-09-03 15:47:13,treatment,mobile,returning,Social,UK,1,0,0,0,0.0,2
+700049,2024-09-14 04:26:48,treatment,mobile,returning,Paid Search,US,1,0,0,0,0.0,13
+700050,2024-09-02 21:29:26,control,mobile,new,Organic,US,1,0,0,0,0.0,1
+700051,2024-09-05 21:35:31,control,desktop,new,Social,US,1,0,0,0,0.0,4
+700052,2024-09-16 10:58:28,treatment,mobile,returning,Paid Search,UK,1,0,0,0,0.0,15
+700053,2024-09-29 05:37:55,treatment,mobile,new,Paid Search,CA,1,0,0,0,0.0,28
+700054,2024-09-15 11:31:40,control,desktop,returning,Organic,US,1,0,0,0,0.0,14
+700055,2024-09-24 08:54:39,control,mobile,new,Social,UK,1,0,0,0,0.0,23
+700056,2024-09-27 11:09:23,control,mobile,returning,Social,US,1,0,0,0,0.0,26
+700057,2024-09-25 20:05:41,treatment,mobile,returning,Organic,US,1,1,1,0,0.0,24
+700058,2024-09-19 20:13:06,control,mobile,returning,Organic,US,1,0,0,0,0.0,18
+700059,2024-09-14 13:58:31,treatment,desktop,returning,Paid Search,US,1,0,0,0,0.0,13
+700060,2024-09-16 14:11:30,treatment,mobile,new,Social,CA,1,0,0,0,0.0,15
+700061,2024-09-09 02:51:12,control,desktop,new,Social,CA,1,1,1,0,0.0,8
+700062,2024-09-15 14:57:29,control,desktop,new,Paid Search,US,1,0,0,0,0.0,14
+700063,2024-09-12 17:33:09,control,desktop,new,Organic,US,1,1,0,0,0.0,11
+700064,2024-09-08 03:58:44,treatment,desktop,new,Organic,US,1,0,0,0,0.0,7
+700065,2024-09-29 23:05:16,treatment,mobile,new,Direct,US,1,0,0,0,0.0,28
+700066,2024-09-02 13:43:41,treatment,mobile,returning,Organic,UK,1,0,0,0,0.0,1
+700067,2024-09-04 19:29:26,control,desktop,new,Paid Search,US,1,0,0,0,0.0,3
+700068,2024-09-07 23:55:26,treatment,desktop,returning,Social,US,1,0,0,0,0.0,6
+700069,2024-09-29 21:34:12,treatment,desktop,new,Organic,US,1,1,0,0,0.0,28
+700070,2024-09-21 11:59:05,control,desktop,new,Paid Search,AU,1,0,0,0,0.0,20
+700071,2024-09-26 22:11:50,treatment,mobile,new,Direct,US,1,1,0,0,0.0,25
+700072,2024-09-07 07:35:34,treatment,desktop,returning,Organic,US,1,1,0,0,0.0,6
+700073,2024-09-22 20:47:08,treatment,mobile,returning,Social,CA,1,0,0,0,0.0,21
+700074,2024-09-12 15:32:55,treatment,desktop,new,Organic,US,1,0,0,0,0.0,11
+700075,2024-09-15 15:22:54,treatment,desktop,new,Direct,UK,1,1,0,0,0.0,14
+700076,2024-09-02 09:07:22,control,mobile,new,Email,CA,1,0,0,0,0.0,1
+700077,2024-09-19 11:30:45,treatment,mobile,new,Organic,UK,1,1,1,1,72.76,18
+700078,2024-09-25 18:45:13,treatment,mobile,returning,Social,AU,1,0,0,0,0.0,24
+700079,2024-09-20 16:00:06,control,desktop,new,Social,CA,1,0,0,0,0.0,19
+700080,2024-09-06 21:58:44,control,mobile,new,Direct,US,1,0,0,0,0.0,5
+700081,2024-09-16 20:26:35,control,mobile,new,Organic,CA,1,1,0,0,0.0,15
+700082,2024-09-09 09:17:44,control,desktop,returning,Social,AU,1,1,1,0,0.0,8
+700083,2024-09-29 09:05:21,treatment,mobile,new,Organic,AU,1,0,0,0,0.0,28
+700084,2024-09-26 13:30:17,treatment,mobile,new,Social,CA,1,1,0,0,0.0,25
+700085,2024-09-07 17:27:06,control,mobile,new,Email,US,1,0,0,0,0.0,6
+700086,2024-09-16 20:29:33,treatment,mobile,new,Organic,CA,1,1,0,0,0.0,15
+700087,2024-09-28 16:21:36,control,mobile,new,Social,CA,1,0,0,0,0.0,27
+700088,2024-09-25 09:39:04,treatment,mobile,new,Direct,UK,1,0,0,0,0.0,24
+700089,2024-09-21 06:56:05,treatment,desktop,returning,Organic,US,1,0,0,0,0.0,20
+700090,2024-09-19 16:30:40,treatment,desktop,new,Email,UK,1,0,0,0,0.0,18
+700091,2024-09-03 15:16:59,treatment,desktop,new,Email,UK,1,0,0,0,0.0,2
+700092,2024-09-22 13:29:21,treatment,desktop,returning,Email,UK,1,0,0,0,0.0,21
+700093,2024-09-15 20:42:42,control,desktop,returning,Organic,US,1,0,0,0,0.0,14
+700094,2024-09-04 12:48:58,control,desktop,new,Direct,CA,1,1,1,0,0.0,3
+700095,2024-09-08 03:14:03,control,mobile,new,Organic,UK,1,1,1,0,0.0,7
+700096,2024-09-17 08:14:31,treatment,desktop,new,Organic,UK,1,0,0,0,0.0,16
+700097,2024-09-22 03:22:08,control,desktop,returning,Organic,US,1,1,1,1,80.95,21
+700098,2024-09-16 08:29:21,treatment,mobile,returning,Organic,CA,1,0,0,0,0.0,15
+700099,2024-09-19 08:33:19,control,mobile,new,Direct,AU,1,0,0,0,0.0,18
+700100,2024-09-26 23:53:16,control,mobile,new,Organic,UK,1,1,1,1,52.96,25
+700101,2024-09-21 04:57:57,treatment,mobile,new,Paid Search,UK,1,0,0,0,0.0,20
+700102,2024-09-12 05:53:23,control,desktop,new,Email,UK,1,0,0,0,0.0,11
+700103,2024-09-20 23:31:11,control,desktop,returning,Organic,UK,1,0,0,0,0.0,19
+700104,2024-09-18 23:48:24,control,desktop,new,Paid Search,UK,1,1,0,0,0.0,17
+700105,2024-09-05 04:22:36,treatment,mobile,new,Social,US,1,0,0,0,0.0,4
+700106,2024-09-03 15:25:44,control,desktop,new,Social,US,1,1,1,0,0.0,2
+700107,2024-09-20 01:15:41,control,mobile,new,Organic,AU,1,1,1,0,0.0,19
+700108,2024-09-12 23:35:43,control,mobile,new,Direct,UK,1,0,0,0,0.0,11
+700109,2024-09-18 03:40:12,treatment,desktop,new,Social,AU,1,0,0,0,0.0,17
+700110,2024-09-11 19:57:56,treatment,mobile,returning,Paid Search,AU,1,0,0,0,0.0,10
+700111,2024-09-08 10:19:26,control,mobile,new,Social,US,1,0,0,0,0.0,7
+700112,2024-09-06 16:56:02,treatment,desktop,new,Paid Search,US,1,1,1,1,65.11,5
+700113,2024-09-12 06:30:37,control,mobile,returning,Direct,US,1,0,0,0,0.0,11
+700114,2024-09-24 01:59:52,treatment,mobile,new,Organic,US,1,0,0,0,0.0,23
+700115,2024-09-13 17:22:10,control,mobile,new,Paid Search,US,1,0,0,0,0.0,12
+700116,2024-09-12 07:30:55,treatment,mobile,new,Paid Search,US,1,0,0,0,0.0,11
+700117,2024-09-18 01:04:52,control,desktop,new,Paid Search,UK,1,0,0,0,0.0,17
+700118,2024-09-29 23:21:06,control,desktop,new,Direct,US,1,0,0,0,0.0,28
+700119,2024-09-12 20:59:10,control,desktop,returning,Direct,AU,1,0,0,0,0.0,11
+700120,2024-09-18 14:04:14,treatment,mobile,returning,Paid Search,UK,1,1,0,0,0.0,17
+700121,2024-09-14 06:09:27,treatment,desktop,new,Organic,US,1,1,1,0,0.0,13
+700122,2024-09-18 12:59:39,treatment,desktop,returning,Organic,CA,1,1,1,1,54.82,17
+700123,2024-09-14 21:29:21,control,desktop,new,Email,US,1,1,1,0,0.0,13
+700124,2024-09-19 07:34:53,treatment,mobile,new,Email,CA,1,0,0,0,0.0,18
+700125,2024-09-17 20:17:50,control,desktop,new,Email,US,1,0,0,0,0.0,16
+700126,2024-09-20 08:45:48,control,mobile,returning,Social,US,1,0,0,0,0.0,19
+700127,2024-09-28 18:31:44,treatment,mobile,new,Paid Search,AU,1,0,0,0,0.0,27
+700128,2024-09-06 16:50:58,treatment,mobile,returning,Organic,US,1,0,0,0,0.0,5
+700129,2024-09-17 00:51:19,treatment,desktop,new,Paid Search,US,1,1,0,0,0.0,16
+700130,2024-09-14 04:06:26,treatment,mobile,new,Organic,CA,1,0,0,0,0.0,13
+700131,2024-09-12 15:14:01,control,mobile,returning,Organic,CA,1,0,0,0,0.0,11
+700132,2024-09-08 13:13:34,treatment,desktop,new,Email,US,1,0,0,0,0.0,7
+700133,2024-09-03 03:00:09,treatment,mobile,new,Organic,CA,1,0,0,0,0.0,2
+700134,2024-09-13 03:32:59,treatment,mobile,new,Paid Search,US,1,0,0,0,0.0,12
+700135,2024-09-25 08:33:47,control,mobile,returning,Organic,US,1,0,0,0,0.0,24
+700136,2024-09-04 13:56:58,treatment,desktop,returning,Social,US,1,1,0,0,0.0,3
+700137,2024-09-13 20:33:18,treatment,desktop,new,Organic,UK,1,0,0,0,0.0,12
+700138,2024-09-29 01:16:18,control,mobile,new,Organic,UK,1,1,1,0,0.0,28
+700139,2024-09-28 09:45:20,control,mobile,returning,Organic,US,1,1,0,0,0.0,27
+700140,2024-09-08 01:13:09,treatment,mobile,returning,Paid Search,UK,1,1,1,0,0.0,7
+700141,2024-09-02 17:17:57,control,mobile,new,Social,US,1,0,0,0,0.0,1
+700142,2024-09-20 04:21:12,control,mobile,new,Social,US,1,1,0,0,0.0,19
+700143,2024-09-02 10:11:03,control,mobile,returning,Direct,AU,1,0,0,0,0.0,1
+700144,2024-09-10 12:21:22,control,desktop,new,Paid Search,AU,1,0,0,0,0.0,9
+700145,2024-09-15 12:50:14,treatment,mobile,new,Paid Search,UK,1,0,0,0,0.0,14
+700146,2024-09-26 18:19:41,treatment,mobile,new,Organic,UK,1,0,0,0,0.0,25
+700147,2024-09-04 04:04:35,control,desktop,new,Email,UK,1,0,0,0,0.0,3
+700149,2024-09-16 15:01:23,treatment,desktop,new,Direct,UK,1,1,0,0,0.0,15
+700150,2024-09-05 07:26:35,control,desktop,new,Organic,US,1,1,1,0,0.0,4
+700151,2024-09-25 15:02:56,treatment,mobile,new,Direct,US,1,1,0,0,0.0,24
+700152,2024-09-25 08:49:41,control,desktop,new,Social,US,1,1,1,1,56.1,24
+700153,2024-09-15 04:45:25,control,desktop,new,Paid Search,US,1,0,0,0,0.0,14
+700154,2024-09-28 07:47:29,control,mobile,new,Paid Search,UK,1,1,1,1,44.98,27
+700155,2024-09-18 16:15:31,control,mobile,new,Organic,US,1,0,0,0,0.0,17
+700156,2024-09-27 22:11:34,control,mobile,returning,Direct,AU,1,1,1,0,0.0,26
+700158,2024-09-17 10:57:03,control,mobile,new,Email,US,1,0,0,0,0.0,16
+700159,2024-09-09 16:09:10,treatment,mobile,returning,Organic,US,1,1,1,0,0.0,8
+700160,2024-09-06 16:40:34,control,desktop,new,Social,US,1,1,1,0,0.0,5
+700161,2024-09-17 22:27:29,control,mobile,new,Direct,US,1,1,1,1,40.88,16
+700162,2024-09-07 12:53:21,treatment,mobile,returning,Organic,US,1,1,0,0,0.0,6
+700163,2024-09-23 22:49:58,treatment,desktop,new,Social,US,1,0,0,0,0.0,22
+700164,2024-09-27 03:24:28,treatment,mobile,new,Email,US,1,0,0,0,0.0,26
+700165,2024-09-08 11:59:24,treatment,mobile,returning,Organic,US,1,0,0,0,0.0,7
+700166,2024-09-17 07:51:19,treatment,desktop,returning,Paid Search,US,1,1,0,0,0.0,16
+700167,2024-09-03 12:08:20,control,mobile,new,Organic,US,1,0,0,0,0.0,2
+700168,2024-09-07 02:47:34,control,desktop,new,Social,US,1,1,0,0,0.0,6
+700169,2024-09-12 15:35:45,control,desktop,returning,Email,UK,1,0,0,0,0.0,11
+700170,2024-09-26 23:17:10,control,mobile,returning,Organic,UK,1,0,0,0,0.0,25
+700171,2024-09-29 13:22:34,control,mobile,new,Paid Search,US,1,0,0,0,0.0,28
+700172,2024-09-19 11:20:33,control,mobile,new,Social,US,1,0,0,0,0.0,18
+700173,2024-09-18 19:43:07,control,mobile,returning,Email,UK,1,0,0,0,0.0,17
+700174,2024-09-17 05:24:39,treatment,desktop,new,Organic,UK,1,1,1,0,0.0,16
+700175,2024-09-03 07:38:42,treatment,mobile,returning,Direct,UK,1,1,0,0,0.0,2
+700176,2024-09-12 23:07:57,treatment,mobile,new,Social,US,1,1,1,1,90.96,11
+700177,2024-09-29 19:13:43,treatment,mobile,returning,Social,US,1,1,0,0,0.0,28
+700178,2024-09-13 12:52:34,treatment,mobile,new,Social,AU,1,0,0,0,0.0,12
+700179,2024-09-07 13:22:56,treatment,desktop,new,Organic,AU,1,0,0,0,0.0,6
+700180,2024-09-08 18:40:28,treatment,desktop,new,Social,US,1,0,0,0,0.0,7
+700181,2024-09-21 11:34:55,treatment,mobile,new,Organic,US,1,0,0,0,0.0,20
+700182,2024-09-03 23:28:25,control,mobile,new,Email,US,1,1,1,0,0.0,2
+700183,2024-09-29 02:40:21,treatment,mobile,new,Organic,US,1,1,1,0,0.0,28
+700184,2024-09-26 11:37:35,treatment,desktop,new,Organic,US,1,0,0,0,0.0,25
+700185,2024-09-17 09:35:27,treatment,mobile,new,Direct,US,1,0,0,0,0.0,16
+700186,2024-09-15 14:47:03,treatment,desktop,returning,Organic,US,1,0,0,0,0.0,14
+700187,2024-09-23 13:45:13,control,mobile,new,Organic,AU,1,0,0,0,0.0,22
+700188,2024-09-17 05:18:26,treatment,desktop,returning,Organic,US,1,1,0,0,0.0,16
+700189,2024-09-15 20:06:20,treatment,mobile,returning,Paid Search,US,1,0,0,0,0.0,14
+700190,2024-09-11 22:58:04,control,mobile,new,Social,US,1,1,1,0,0.0,10
+700191,2024-09-14 20:42:41,control,mobile,new,Organic,UK,1,1,1,1,61.39,13
+700192,2024-09-23 02:18:01,control,mobile,new,Organic,US,1,0,0,0,0.0,22
+700193,2024-09-03 07:25:47,treatment,mobile,new,Social,UK,1,0,0,0,0.0,2
+700194,2024-09-02 13:32:12,treatment,mobile,new,Direct,UK,1,0,0,0,0.0,1
+700195,2024-09-22 21:24:44,treatment,desktop,returning,Social,US,1,0,0,0,0.0,21
+700196,2024-09-12 00:37:32,treatment,desktop,new,Organic,CA,1,0,0,0,0.0,11
+700197,2024-09-24 17:25:11,treatment,mobile,new,Organic,US,1,0,0,0,0.0,23
+700198,2024-09-02 08:58:34,control,mobile,returning,Paid Search,CA,1,0,0,0,0.0,1
+700199,2024-09-27 06:43:51,treatment,mobile,new,Organic,US,1,0,0,0,0.0,26
+700201,2024-09-13 01:36:33,control,desktop,new,Social,UK,1,0,0,0,0.0,12
+700202,2024-09-29 14:42:18,control,desktop,returning,Direct,US,1,0,0,0,0.0,28
+700203,2024-09-05 19:47:41,treatment,mobile,new,Direct,CA,1,0,0,0,0.0,4
+700204,2024-09-20 23:12:46,control,desktop,new,Direct,AU,1,1,1,1,32.55,19
+700205,2024-09-22 19:44:56,treatment,desktop,returning,Paid Search,UK,1,0,0,0,0.0,21
+700206,2024-09-13 02:53:07,control,desktop,returning,Social,US,1,1,0,0,0.0,12
+700207,2024-09-04 15:34:52,control,mobile,returning,Social,US,1,0,0,0,0.0,3
+700208,2024-09-16 03:08:23,treatment,mobile,new,Organic,US,1,0,0,0,0.0,15
+700209,2024-09-14 12:47:05,treatment,desktop,new,Paid Search,US,1,0,0,0,0.0,13
+700210,2024-09-26 11:40:22,treatment,mobile,new,Email,US,1,0,0,0,0.0,25
+700211,2024-09-21 03:34:59,treatment,mobile,new,Paid Search,US,1,0,0,0,0.0,20
+700212,2024-09-11 02:58:34,control,desktop,new,Paid Search,US,1,0,0,0,0.0,10
+700213,2024-09-03 16:23:11,treatment,desktop,new,Paid Search,UK,1,1,1,1,88.02,2
+700214,2024-09-18 09:04:16,control,desktop,new,Paid Search,AU,1,0,0,0,0.0,17
+700215,2024-09-09 08:41:21,treatment,mobile,new,Paid Search,US,1,0,0,0,0.0,8
+700216,2024-09-21 13:30:59,treatment,mobile,returning,Direct,US,1,0,0,0,0.0,20
+700217,2024-09-26 05:16:44,treatment,desktop,returning,Social,US,1,1,1,0,0.0,25
+700218,2024-09-11 12:10:20,treatment,mobile,returning,Social,UK,1,1,1,0,0.0,10
+700219,2024-09-27 17:06:08,treatment,desktop,new,Paid Search,US,1,1,0,0,0.0,26
+700220,2024-09-16 05:52:44,control,desktop,returning,Paid Search,UK,1,0,0,0,0.0,15
+700221,2024-09-16 15:15:56,control,mobile,returning,Paid Search,US,1,1,0,0,0.0,15
+700222,2024-09-23 11:35:05,control,mobile,new,Paid Search,US,1,0,0,0,0.0,22
+700223,2024-09-24 11:20:17,treatment,mobile,returning,Organic,UK,1,0,0,0,0.0,23
+700224,2024-09-27 19:07:09,treatment,desktop,new,Direct,CA,1,0,0,0,0.0,26
+700225,2024-09-29 11:42:59,control,mobile,new,Social,US,1,0,0,0,0.0,28
+700226,2024-09-06 21:03:17,treatment,mobile,new,Paid Search,US,1,0,0,0,0.0,5
+700227,2024-09-13 18:53:10,treatment,mobile,new,Organic,US,1,0,0,0,0.0,12
+700228,2024-09-28 22:57:24,control,mobile,returning,Direct,US,1,0,0,0,0.0,27
+700229,2024-09-10 15:33:37,treatment,desktop,new,Organic,US,1,0,0,0,0.0,9
+700230,2024-09-02 07:11:08,control,mobile,new,Organic,UK,1,0,0,0,0.0,1
+700231,2024-09-18 22:39:31,treatment,desktop,new,Organic,US,1,1,1,0,0.0,17
+700232,2024-09-23 02:37:40,treatment,mobile,returning,Paid Search,UK,1,0,0,0,0.0,22
+700233,2024-09-22 13:25:44,control,desktop,new,Paid Search,US,1,1,1,0,0.0,21
+700234,2024-09-24 13:24:53,control,mobile,new,Social,US,1,0,0,0,0.0,23
+700235,2024-09-20 20:14:55,treatment,mobile,new,Direct,US,1,0,0,0,0.0,19
+700236,2024-09-05 22:28:18,control,desktop,new,Direct,UK,1,0,0,0,0.0,4
+700237,2024-09-25 04:43:51,treatment,desktop,new,Social,UK,1,0,0,0,0.0,24
+700238,2024-09-13 07:05:10,treatment,desktop,returning,Organic,UK,1,0,0,0,0.0,12
+700239,2024-09-25 14:08:41,treatment,mobile,new,Social,UK,1,1,0,0,0.0,24
+700240,2024-09-24 19:33:25,treatment,desktop,new,Paid Search,US,1,0,0,0,0.0,23
+700241,2024-09-29 20:22:51,control,desktop,returning,Email,US,1,1,1,1,93.9,28
+700242,2024-09-02 10:37:57,treatment,desktop,new,Organic,UK,1,1,1,0,0.0,1
+700243,2024-09-26 17:41:13,treatment,mobile,new,Direct,CA,1,0,0,0,0.0,25
+700244,2024-09-19 23:52:28,treatment,desktop,new,Organic,US,1,1,0,0,0.0,18
+700245,2024-09-15 20:32:08,treatment,mobile,new,Organic,CA,1,0,0,0,0.0,14
+700246,2024-09-24 14:17:32,treatment,mobile,returning,Organic,UK,1,0,0,0,0.0,23
+700247,2024-09-28 15:48:37,control,desktop,new,Paid Search,US,1,0,0,0,0.0,27
+700248,2024-09-16 16:00:59,control,mobile,new,Direct,US,1,0,0,0,0.0,15
+700249,2024-09-04 12:16:12,treatment,mobile,new,Organic,US,1,0,0,0,0.0,3
+700250,2024-09-22 23:00:11,treatment,mobile,returning,Email,US,1,0,0,0,0.0,21
+700251,2024-09-08 15:08:06,treatment,mobile,new,Social,UK,1,0,0,0,0.0,7
+700252,2024-09-08 14:07:06,treatment,mobile,new,Paid Search,US,1,0,0,0,0.0,7
+700253,2024-09-07 01:19:10,treatment,mobile,new,Email,CA,1,0,0,0,0.0,6
+700254,2024-09-07 21:51:04,treatment,mobile,new,Direct,UK,1,1,1,0,0.0,6
+700255,2024-09-27 00:53:46,treatment,desktop,returning,Organic,US,1,0,0,0,0.0,26
+700256,2024-09-12 08:28:04,control,desktop,new,Email,CA,1,0,0,0,0.0,11
+700257,2024-09-04 06:22:39,treatment,mobile,returning,Email,US,1,0,0,0,0.0,3
+700258,2024-09-07 05:52:47,treatment,mobile,returning,Social,UK,1,1,0,0,0.0,6
+700259,2024-09-13 23:32:28,treatment,mobile,returning,Paid Search,US,1,1,1,0,0.0,12
+700260,2024-09-11 17:03:49,treatment,desktop,new,Paid Search,CA,1,0,0,0,0.0,10
+700261,2024-09-10 21:29:52,treatment,mobile,returning,Email,UK,1,0,0,0,0.0,9
+700262,2024-09-28 02:37:45,control,mobile,returning,Direct,US,1,0,0,0,0.0,27
+700263,2024-09-26 03:18:28,control,desktop,new,Email,US,1,0,0,0,0.0,25
+700264,2024-09-18 05:50:13,control,mobile,new,Social,CA,1,1,1,1,33.61,17
+700265,2024-09-29 12:46:40,treatment,mobile,new,Email,US,1,1,0,0,0.0,28
+700266,2024-09-11 19:04:24,control,mobile,new,Organic,US,1,1,1,0,0.0,10
+700267,2024-09-05 12:16:23,treatment,mobile,new,Organic,US,1,0,0,0,0.0,4
+700268,2024-09-09 19:53:38,control,mobile,new,Organic,CA,1,0,0,0,0.0,8
+700269,2024-09-04 14:50:41,treatment,mobile,new,Organic,CA,1,0,0,0,0.0,3
+700270,2024-09-28 14:08:34,treatment,desktop,new,Organic,US,1,1,1,1,62.83,27
+700271,2024-09-08 02:42:35,control,desktop,new,Email,AU,1,0,0,0,0.0,7
+700272,2024-09-14 07:39:19,treatment,mobile,new,Direct,UK,1,0,0,0,0.0,13
+700273,2024-09-07 00:54:57,treatment,mobile,returning,Organic,CA,1,1,1,1,77.75,6
+700274,2024-09-29 22:24:16,treatment,mobile,new,Organic,US,1,0,0,0,0.0,28
+700275,2024-09-06 23:27:10,control,desktop,returning,Paid Search,US,1,0,0,0,0.0,5
+700276,2024-09-16 21:38:13,treatment,desktop,new,Direct,AU,1,0,0,0,0.0,15
+700277,2024-09-28 01:59:56,treatment,desktop,returning,Social,US,1,0,0,0,0.0,27
+700278,2024-09-16 15:47:34,control,desktop,returning,Organic,UK,1,0,0,0,0.0,15
+700279,2024-09-27 11:39:34,treatment,mobile,new,Organic,US,1,0,0,0,0.0,26
+700280,2024-09-27 17:50:20,treatment,mobile,new,Social,US,1,0,0,0,0.0,26
+700281,2024-09-23 14:54:44,control,mobile,new,Direct,US,1,1,0,0,0.0,22
+700282,2024-09-22 15:11:59,control,mobile,new,Paid Search,US,1,1,1,0,0.0,21
+700283,2024-09-18 15:42:01,treatment,mobile,new,Paid Search,US,1,0,0,0,0.0,17
+700284,2024-09-18 08:17:32,treatment,mobile,new,Social,US,1,1,0,0,0.0,17
+700285,2024-09-25 20:31:15,treatment,mobile,returning,Direct,UK,1,1,0,0,0.0,24
+700286,2024-09-13 09:53:36,control,desktop,returning,Email,US,1,1,0,0,0.0,12
+700287,2024-09-28 08:13:23,treatment,desktop,new,Paid Search,CA,1,0,0,0,0.0,27
+700288,2024-09-26 17:52:57,control,mobile,returning,Social,US,1,0,0,0,0.0,25
+700289,2024-09-12 22:41:06,control,mobile,new,Email,CA,1,1,1,1,44.99,11
+700290,2024-09-13 20:10:22,control,desktop,returning,Social,US,1,0,0,0,0.0,12
+700291,2024-09-22 20:00:49,treatment,desktop,new,Social,US,1,0,0,0,0.0,21
+700292,2024-09-27 01:38:29,control,desktop,returning,Direct,US,1,1,0,0,0.0,26
+700293,2024-09-04 06:03:32,control,mobile,new,Direct,US,1,0,0,0,0.0,3
+700294,2024-09-03 20:02:40,control,mobile,new,Organic,UK,1,0,0,0,0.0,2
+700295,2024-09-08 07:07:35,control,mobile,returning,Organic,US,1,0,0,0,0.0,7
+700296,2024-09-14 06:24:11,treatment,mobile,returning,Organic,US,1,0,0,0,0.0,13
+700297,2024-09-06 08:11:06,control,mobile,new,Organic,US,1,0,0,0,0.0,5
+700298,2024-09-16 20:27:28,treatment,mobile,returning,Organic,US,1,1,0,0,0.0,15
+700299,2024-09-17 03:32:13,treatment,desktop,new,Email,US,1,0,0,0,0.0,16
+700300,2024-09-28 05:04:04,control,desktop,returning,Organic,US,1,0,0,0,0.0,27
+700301,2024-09-22 13:57:45,treatment,desktop,new,Direct,UK,1,0,0,0,0.0,21
+700302,2024-09-09 02:56:36,control,mobile,new,Social,CA,1,0,0,0,0.0,8
+700303,2024-09-24 21:37:58,control,mobile,returning,Paid Search,UK,1,0,0,0,0.0,23
+700304,2024-09-24 15:39:04,treatment,mobile,new,Organic,US,1,0,0,0,0.0,23
+700305,2024-09-21 13:37:43,control,mobile,new,Social,US,1,0,0,0,0.0,20
+700306,2024-09-20 00:06:00,treatment,mobile,returning,Organic,UK,1,1,0,0,0.0,19
+700307,2024-09-10 14:20:10,treatment,desktop,new,Paid Search,UK,1,1,1,0,0.0,9
+700308,2024-09-22 03:35:32,control,desktop,new,Email,US,1,0,0,0,0.0,21
+700309,2024-09-05 00:53:17,treatment,mobile,new,Direct,US,1,0,0,0,0.0,4
+700310,2024-09-19 00:58:40,treatment,desktop,new,Organic,AU,1,0,0,0,0.0,18
+700311,2024-09-27 02:13:18,control,mobile,new,Social,US,1,0,0,0,0.0,26
+700312,2024-09-29 20:53:28,control,desktop,returning,Paid Search,UK,1,0,0,0,0.0,28
+700313,2024-09-10 04:03:04,control,mobile,returning,Organic,CA,1,0,0,0,0.0,9
+700314,2024-09-11 16:27:37,treatment,desktop,new,Organic,US,1,0,0,0,0.0,10
+700315,2024-09-19 06:20:31,control,mobile,new,Organic,AU,1,0,0,0,0.0,18
+700316,2024-09-13 00:06:55,treatment,desktop,new,Organic,US,1,0,0,0,0.0,12
+700317,2024-09-22 16:02:12,treatment,mobile,new,Paid Search,US,1,0,0,0,0.0,21
+700318,2024-09-07 02:01:17,control,desktop,new,Organic,AU,1,1,1,0,0.0,6
+700319,2024-09-06 04:02:31,treatment,desktop,new,Organic,CA,1,0,0,0,0.0,5
+700320,2024-09-03 04:59:31,treatment,mobile,new,Organic,CA,1,0,0,0,0.0,2
+700321,2024-09-15 22:36:34,control,desktop,new,Organic,UK,1,1,1,1,87.32,14
+700322,2024-09-07 21:20:43,control,mobile,new,Organic,US,1,0,0,0,0.0,6
+700323,2024-09-10 19:10:19,control,mobile,new,Social,US,1,0,0,0,0.0,9
+700324,2024-09-27 17:36:05,treatment,mobile,new,Paid Search,US,1,0,0,0,0.0,26
+700325,2024-09-24 11:40:47,control,desktop,new,Paid Search,CA,1,0,0,0,0.0,23
+700326,2024-09-25 01:04:12,control,mobile,new,Email,US,1,0,0,0,0.0,24
+700327,2024-09-18 23:28:21,treatment,desktop,new,Paid Search,US,1,0,0,0,0.0,17
+700328,2024-09-05 21:25:03,treatment,desktop,new,Organic,US,1,0,0,0,0.0,4
+700329,2024-09-22 18:20:12,treatment,mobile,new,Social,US,1,0,0,0,0.0,21
+700330,2024-09-18 01:07:34,treatment,desktop,new,Paid Search,CA,1,1,1,0,0.0,17
+700331,2024-09-27 03:12:07,control,mobile,returning,Email,UK,1,0,0,0,0.0,26
+700332,2024-09-15 12:35:45,control,desktop,returning,Paid Search,US,1,0,0,0,0.0,14
+700333,2024-09-06 00:57:23,control,mobile,returning,Paid Search,US,1,1,1,0,0.0,5
+700334,2024-09-18 21:19:19,treatment,mobile,new,Social,US,1,0,0,0,0.0,17
+700335,2024-09-14 18:38:12,treatment,mobile,returning,Organic,US,1,1,1,0,0.0,13
+700336,2024-09-20 08:42:01,control,mobile,new,Organic,UK,1,0,0,0,0.0,19
+700337,2024-09-12 05:20:00,control,desktop,returning,Paid Search,CA,1,0,0,0,0.0,11
+700338,2024-09-10 01:07:27,treatment,mobile,new,Paid Search,US,1,0,0,0,0.0,9
+700339,2024-09-05 01:40:18,control,mobile,new,Organic,AU,1,0,0,0,0.0,4
+700340,2024-09-28 22:12:13,treatment,mobile,new,Organic,US,1,0,0,0,0.0,27
+700341,2024-09-23 14:51:44,treatment,mobile,new,Organic,UK,1,0,0,0,0.0,22
+700342,2024-09-15 15:13:19,control,mobile,new,Organic,US,1,0,0,0,0.0,14
+700343,2024-09-08 15:55:37,control,mobile,returning,Organic,UK,1,1,0,0,0.0,7
+700344,2024-09-19 14:52:19,control,mobile,new,Social,UK,1,0,0,0,0.0,18
+700345,2024-09-13 02:12:47,treatment,desktop,new,Paid Search,CA,1,0,0,0,0.0,12
+700346,2024-09-19 05:08:23,treatment,mobile,new,Direct,US,1,0,0,0,0.0,18
+700347,2024-09-04 09:12:48,control,mobile,returning,Paid Search,CA,1,0,0,0,0.0,3
+700348,2024-09-07 23:00:28,control,mobile,new,Organic,CA,1,0,0,0,0.0,6
+700349,2024-09-22 23:52:56,control,desktop,returning,Email,US,1,1,1,0,0.0,21
+700350,2024-09-03 09:30:38,treatment,mobile,new,Paid Search,UK,1,0,0,0,0.0,2
+700351,2024-09-20 04:07:09,treatment,desktop,returning,Paid Search,CA,1,0,0,0,0.0,19
+700352,2024-09-13 14:36:28,control,mobile,new,Organic,US,1,1,0,0,0.0,12
+700353,2024-09-02 15:14:41,control,mobile,new,Paid Search,UK,1,0,0,0,0.0,1
+700354,2024-09-23 08:08:10,control,mobile,new,Paid Search,US,1,0,0,0,0.0,22
+700355,2024-09-21 19:12:42,treatment,desktop,new,Organic,CA,1,0,0,0,0.0,20
+700356,2024-09-24 16:08:26,treatment,desktop,returning,Organic,US,1,0,0,0,0.0,23
+700357,2024-09-27 12:00:18,control,mobile,new,Organic,US,1,0,0,0,0.0,26
+700358,2024-09-22 23:10:43,control,mobile,returning,Organic,UK,1,0,0,0,0.0,21
+700359,2024-09-25 12:08:29,control,mobile,new,Direct,US,1,1,0,0,0.0,24
+700360,2024-09-05 04:17:09,treatment,mobile,returning,Social,US,1,0,0,0,0.0,4
+700361,2024-09-27 02:05:29,treatment,mobile,returning,Email,US,1,0,0,0,0.0,26
+700362,2024-09-27 03:44:53,treatment,mobile,new,Organic,UK,1,0,0,0,0.0,26
+700363,2024-09-21 12:20:00,control,mobile,new,Organic,UK,1,0,0,0,0.0,20
+700364,2024-09-24 15:34:02,control,mobile,new,Email,US,1,0,0,0,0.0,23
+700365,2024-09-22 01:44:49,treatment,mobile,returning,Organic,US,1,0,0,0,0.0,21
+700366,2024-09-26 18:04:55,control,desktop,new,Direct,UK,1,1,1,0,0.0,25
+700367,2024-09-26 09:53:42,treatment,desktop,new,Organic,CA,1,1,1,0,0.0,25
+700368,2024-09-16 07:59:12,control,mobile,returning,Paid Search,US,1,1,1,0,0.0,15
+700369,2024-09-24 09:56:35,treatment,desktop,new,Organic,US,1,0,0,0,0.0,23
+700370,2024-09-27 17:46:34,treatment,desktop,new,Email,US,1,0,0,0,0.0,26
+700371,2024-09-10 01:40:42,control,desktop,new,Direct,UK,1,0,0,0,0.0,9
+700372,2024-09-03 03:45:18,control,desktop,new,Paid Search,US,1,0,0,0,0.0,2
+700373,2024-09-06 20:06:56,control,mobile,returning,Email,US,1,0,0,0,0.0,5
+700374,2024-09-02 03:06:28,control,mobile,returning,Paid Search,US,1,0,0,0,0.0,1
+700375,2024-09-14 19:07:16,control,mobile,new,Email,US,1,1,0,0,0.0,13
+700376,2024-09-02 09:42:46,control,desktop,returning,Social,AU,1,0,0,0,0.0,1
+700377,2024-09-09 09:22:51,control,mobile,new,Social,UK,1,0,0,0,0.0,8
+700378,2024-09-09 04:04:18,treatment,desktop,new,Paid Search,US,1,1,1,1,62.83,8
+700379,2024-09-21 05:32:55,treatment,desktop,new,Organic,US,1,1,0,0,0.0,20
+700380,2024-09-08 11:13:11,treatment,desktop,new,Email,US,1,0,0,0,0.0,7
+700381,2024-09-28 04:28:35,treatment,mobile,new,Direct,UK,1,0,0,0,0.0,27
+700382,2024-09-07 18:18:26,control,desktop,returning,Organic,CA,1,0,0,0,0.0,6
+700383,2024-09-29 02:32:45,treatment,mobile,new,Organic,US,1,1,1,0,0.0,28
+700384,2024-09-17 00:43:43,treatment,desktop,new,Direct,US,1,0,0,0,0.0,16
+700385,2024-09-08 13:55:18,control,desktop,new,Organic,US,1,1,1,0,0.0,7
+700386,2024-09-03 06:46:26,control,mobile,returning,Social,US,1,0,0,0,0.0,2
+700387,2024-09-10 16:40:32,control,mobile,new,Direct,US,1,1,1,1,32.62,9
+700388,2024-09-18 18:48:04,treatment,desktop,new,Direct,US,1,1,0,0,0.0,17
+700389,2024-09-05 22:44:21,control,desktop,new,Direct,US,1,0,0,0,0.0,4
+700390,2024-09-06 20:11:18,control,mobile,new,Email,US,1,1,0,0,0.0,5
+700391,2024-09-05 13:34:40,control,desktop,new,Organic,AU,1,0,0,0,0.0,4
+700392,2024-09-20 15:50:36,treatment,desktop,new,Social,US,1,0,0,0,0.0,19
+700393,2024-09-04 00:45:08,control,mobile,returning,Organic,US,1,0,0,0,0.0,3
+700394,2024-09-02 10:02:58,treatment,mobile,new,Email,US,1,0,0,0,0.0,1
+700395,2024-09-14 09:42:52,control,desktop,returning,Social,US,1,0,0,0,0.0,13
+700396,2024-09-10 06:13:17,treatment,desktop,new,Organic,US,1,0,0,0,0.0,9
+700397,2024-09-17 00:16:04,control,desktop,new,Organic,AU,1,0,0,0,0.0,16
+700398,2024-09-28 23:11:49,treatment,mobile,new,Direct,US,1,0,0,0,0.0,27
+700399,2024-09-26 15:22:09,treatment,mobile,new,Paid Search,US,1,1,1,0,0.0,25
+700400,2024-09-17 01:27:27,control,mobile,new,Direct,UK,1,0,0,0,0.0,16
+700401,2024-09-20 06:07:48,treatment,mobile,new,Paid Search,US,1,1,1,1,90.55,19
+700402,2024-09-24 18:48:33,treatment,desktop,returning,Email,AU,1,0,0,0,0.0,23
+700403,2024-09-14 17:16:57,control,desktop,returning,Organic,US,1,0,0,0,0.0,13
+700404,2024-09-20 09:58:11,control,mobile,returning,Direct,US,1,0,0,0,0.0,19
+700405,2024-09-08 06:41:46,control,mobile,new,Direct,AU,1,0,0,0,0.0,7
+700406,2024-09-19 00:22:04,control,mobile,returning,Organic,US,1,1,0,0,0.0,18
+700407,2024-09-08 18:37:47,control,mobile,new,Email,US,1,0,0,0,0.0,7
+700408,2024-09-07 15:50:41,treatment,mobile,new,Social,US,1,0,0,0,0.0,6
+700409,2024-09-23 16:33:52,treatment,mobile,new,Email,US,1,0,0,0,0.0,22
+700410,2024-09-18 19:35:09,control,desktop,new,Email,US,1,1,1,1,51.82,17
+700411,2024-09-12 16:32:28,treatment,mobile,new,Direct,UK,1,0,0,0,0.0,11
+700412,2024-09-03 22:05:11,treatment,desktop,new,Organic,US,1,1,0,0,0.0,2
+700413,2024-09-08 19:42:43,control,mobile,returning,Direct,US,1,0,0,0,0.0,7
+700414,2024-09-24 10:32:03,control,mobile,new,Paid Search,US,1,1,0,0,0.0,23
+700415,2024-09-15 03:00:17,control,desktop,returning,Paid Search,AU,1,0,0,0,0.0,14
+700416,2024-09-28 16:33:01,control,mobile,new,Paid Search,US,1,0,0,0,0.0,27
+700417,2024-09-27 18:00:25,control,desktop,new,Email,US,1,0,0,0,0.0,26
+700418,2024-09-25 20:19:36,treatment,mobile,new,Organic,US,1,0,0,0,0.0,24
+700419,2024-09-02 14:32:41,control,mobile,new,Social,AU,1,0,0,0,0.0,1
+700420,2024-09-03 15:59:19,treatment,desktop,returning,Email,CA,1,0,0,0,0.0,2
+700421,2024-09-18 01:16:13,control,desktop,new,Paid Search,US,1,1,1,0,0.0,17
+700422,2024-09-11 11:35:14,control,mobile,returning,Email,US,1,0,0,0,0.0,10
+700423,2024-09-25 06:52:30,control,desktop,new,Organic,AU,1,0,0,0,0.0,24
+700424,2024-09-10 13:03:47,treatment,desktop,returning,Paid Search,US,1,1,0,0,0.0,9
+700425,2024-09-06 03:33:39,control,mobile,new,Direct,US,1,0,0,0,0.0,5
+700426,2024-09-05 12:16:07,treatment,mobile,new,Social,AU,1,0,0,0,0.0,4
+700427,2024-09-10 21:18:25,control,desktop,new,Email,US,1,0,0,0,0.0,9
+700428,2024-09-19 08:52:47,control,mobile,new,Organic,CA,1,0,0,0,0.0,18
+700429,2024-09-05 13:17:23,treatment,mobile,new,Organic,US,1,1,0,0,0.0,4
+700430,2024-09-24 15:21:08,control,mobile,returning,Paid Search,UK,1,0,0,0,0.0,23
+700431,2024-09-10 10:44:41,control,mobile,new,Organic,US,1,1,1,0,0.0,9
+700432,2024-09-10 01:44:23,control,mobile,new,Email,US,1,1,0,0,0.0,9
+700433,2024-09-20 13:42:04,control,desktop,returning,Email,CA,1,0,0,0,0.0,19
+700434,2024-09-26 12:40:55,control,desktop,new,Direct,US,1,0,0,0,0.0,25
+700435,2024-09-14 05:21:21,treatment,desktop,new,Email,US,1,0,0,0,0.0,13
+700436,2024-09-24 12:57:58,treatment,mobile,new,Organic,UK,1,0,0,0,0.0,23
+700437,2024-09-10 15:33:16,treatment,mobile,new,Social,AU,1,0,0,0,0.0,9
+700438,2024-09-05 14:37:26,treatment,desktop,new,Organic,US,1,0,0,0,0.0,4
+700439,2024-09-25 10:24:02,treatment,mobile,new,Organic,CA,1,0,0,0,0.0,24
+700440,2024-09-23 06:43:52,control,mobile,new,Organic,CA,1,1,1,0,0.0,22
+700441,2024-09-23 03:20:49,control,mobile,returning,Social,CA,1,1,1,1,85.33,22
+700442,2024-09-26 19:56:19,control,mobile,new,Email,UK,1,0,0,0,0.0,25
+700443,2024-09-15 21:15:48,control,desktop,returning,Organic,US,1,0,0,0,0.0,14
+700444,2024-09-07 19:48:20,treatment,mobile,new,Email,US,1,0,0,0,0.0,6
+700445,2024-09-18 17:56:47,treatment,desktop,new,Organic,US,1,1,1,0,0.0,17
+700446,2024-09-18 09:55:30,treatment,mobile,new,Paid Search,AU,1,1,0,0,0.0,17
+700447,2024-09-12 06:26:54,control,mobile,new,Direct,US,1,0,0,0,0.0,11
+700448,2024-09-19 19:32:37,treatment,desktop,returning,Paid Search,UK,1,1,1,0,0.0,18
+700449,2024-09-09 20:37:35,control,mobile,returning,Organic,US,1,0,0,0,0.0,8
+700450,2024-09-19 17:07:55,control,desktop,new,Organic,US,1,0,0,0,0.0,18
+700451,2024-09-24 04:55:07,control,desktop,new,Organic,US,1,0,0,0,0.0,23
+700452,2024-09-04 13:58:03,control,mobile,returning,Organic,CA,1,1,0,0,0.0,3
+700453,2024-09-14 16:13:53,treatment,mobile,new,Paid Search,CA,1,0,0,0,0.0,13
+700454,2024-09-20 02:05:28,treatment,desktop,returning,Paid Search,US,1,1,0,0,0.0,19
+700455,2024-09-03 23:28:22,treatment,desktop,returning,Organic,US,1,0,0,0,0.0,2
+700456,2024-09-19 07:46:00,control,desktop,new,Organic,US,1,1,1,1,63.25,18
+700457,2024-09-27 00:22:07,control,mobile,new,Organic,CA,1,0,0,0,0.0,26
+700458,2024-09-25 14:19:30,treatment,desktop,new,Paid Search,US,1,0,0,0,0.0,24
+700459,2024-09-21 23:53:25,control,desktop,returning,Organic,UK,1,0,0,0,0.0,20
+700460,2024-09-24 02:44:05,treatment,desktop,new,Direct,US,1,1,1,1,81.23,23
+700461,2024-09-12 17:38:23,treatment,desktop,returning,Paid Search,CA,1,0,0,0,0.0,11
+700462,2024-09-11 22:43:15,control,mobile,new,Social,US,1,1,0,0,0.0,10
+700463,2024-09-04 22:54:19,control,mobile,new,Paid Search,US,1,0,0,0,0.0,3
+700464,2024-09-22 01:54:18,control,desktop,new,Social,US,1,1,0,0,0.0,21
+700465,2024-09-10 23:26:22,control,desktop,returning,Social,US,1,0,0,0,0.0,9
+700466,2024-09-26 10:06:25,treatment,desktop,returning,Social,UK,1,1,0,0,0.0,25
+700467,2024-09-15 07:16:46,treatment,mobile,new,Paid Search,CA,1,0,0,0,0.0,14
+700468,2024-09-27 21:22:47,treatment,mobile,new,Organic,UK,1,0,0,0,0.0,26
+700469,2024-09-05 21:57:57,control,mobile,new,Paid Search,AU,1,0,0,0,0.0,4
+700470,2024-09-06 05:30:54,treatment,mobile,returning,Organic,CA,1,0,0,0,0.0,5
+700471,2024-09-11 20:53:56,control,mobile,returning,Social,US,1,1,0,0,0.0,10
+700472,2024-09-02 11:01:41,control,mobile,new,Organic,UK,1,0,0,0,0.0,1
+700473,2024-09-15 22:52:58,control,mobile,new,Email,US,1,0,0,0,0.0,14
+700474,2024-09-20 21:52:25,treatment,mobile,new,Paid Search,UK,1,1,0,0,0.0,19
+700475,2024-09-20 07:44:16,treatment,mobile,new,Paid Search,US,1,1,0,0,0.0,19
+700476,2024-09-08 22:58:26,control,desktop,new,Organic,US,1,0,0,0,0.0,7
+700477,2024-09-06 19:58:05,control,mobile,returning,Direct,AU,1,0,0,0,0.0,5
+700478,2024-09-17 21:59:58,treatment,mobile,returning,Paid Search,US,1,0,0,0,0.0,16
+700479,2024-09-19 05:29:41,control,mobile,new,Paid Search,US,1,0,0,0,0.0,18
+700480,2024-09-28 00:46:08,treatment,mobile,returning,Organic,CA,1,1,1,0,0.0,27
+700481,2024-09-27 09:46:51,treatment,mobile,new,Paid Search,UK,1,1,0,0,0.0,26
+700482,2024-09-12 21:20:41,control,mobile,new,Paid Search,US,1,0,0,0,0.0,11
+700483,2024-09-06 15:07:15,control,mobile,new,Direct,US,1,0,0,0,0.0,5
+700484,2024-09-09 13:34:36,control,mobile,new,Paid Search,US,1,0,0,0,0.0,8
+700485,2024-09-26 01:44:14,treatment,mobile,new,Social,CA,1,1,0,0,0.0,25
+700486,2024-09-14 04:36:07,control,mobile,returning,Organic,UK,1,0,0,0,0.0,13
+700487,2024-09-29 01:30:39,control,mobile,new,Paid Search,US,1,1,0,0,0.0,28
+700488,2024-09-20 00:55:46,treatment,mobile,new,Organic,AU,1,0,0,0,0.0,19
+700489,2024-09-18 08:07:00,control,mobile,returning,Email,US,1,0,0,0,0.0,17
+700490,2024-09-04 04:08:57,control,desktop,new,Social,US,1,1,1,1,78.01,3
+700491,2024-09-18 02:26:52,control,mobile,new,Email,US,1,0,0,0,0.0,17
+700492,2024-09-12 23:20:14,treatment,mobile,returning,Organic,US,1,0,0,0,0.0,11
+700493,2024-09-25 23:34:45,treatment,mobile,new,Paid Search,US,1,0,0,0,0.0,24
+700494,2024-09-05 15:52:57,control,mobile,new,Paid Search,AU,1,0,0,0,0.0,4
+700495,2024-09-07 03:37:50,control,mobile,returning,Paid Search,US,1,0,0,0,0.0,6
+700496,2024-09-20 06:02:13,control,mobile,new,Paid Search,US,1,0,0,0,0.0,19
+700497,2024-09-21 10:52:58,control,mobile,new,Social,AU,1,0,0,0,0.0,20
+700498,2024-09-25 09:07:06,treatment,mobile,new,Organic,UK,1,0,0,0,0.0,24
+700499,2024-09-16 12:09:46,control,mobile,new,Organic,US,1,1,0,0,0.0,15
+700500,2024-09-12 12:07:02,treatment,desktop,returning,Organic,US,1,1,1,1,64.7,11
+700501,2024-09-10 04:53:14,treatment,desktop,new,Organic,US,1,1,1,0,0.0,9
+700502,2024-09-12 04:15:54,control,desktop,new,Paid Search,US,1,1,0,0,0.0,11
+700503,2024-09-20 17:49:19,treatment,desktop,returning,Paid Search,AU,1,0,0,0,0.0,19
+700504,2024-09-17 16:04:28,treatment,mobile,returning,Organic,US,1,0,0,0,0.0,16
+700505,2024-09-10 18:31:23,control,desktop,new,Organic,US,1,1,1,1,68.32,9
+700506,2024-09-08 15:16:08,treatment,mobile,returning,Organic,US,1,0,0,0,0.0,7
+700507,2024-09-21 09:22:34,treatment,desktop,new,Email,UK,1,0,0,0,0.0,20
+700508,2024-09-08 11:29:16,treatment,mobile,new,Direct,UK,1,0,0,0,0.0,7
+700509,2024-09-07 03:24:54,control,desktop,new,Organic,US,1,0,0,0,0.0,6
+700510,2024-09-11 20:30:06,treatment,desktop,new,Email,CA,1,0,0,0,0.0,10
+700511,2024-09-25 22:40:31,control,mobile,new,Email,US,1,0,0,0,0.0,24
+700512,2024-09-14 11:54:01,treatment,mobile,returning,Social,US,1,0,0,0,0.0,13
+700513,2024-09-18 04:42:06,treatment,mobile,new,Social,CA,1,0,0,0,0.0,17
+700514,2024-09-04 11:08:32,control,mobile,new,Organic,US,1,0,0,0,0.0,3
+700515,2024-09-11 16:08:33,control,desktop,returning,Email,US,1,0,0,0,0.0,10
+700516,2024-09-23 01:30:57,control,mobile,returning,Organic,US,1,0,0,0,0.0,22
+700517,2024-09-23 08:34:21,control,mobile,new,Organic,US,1,0,0,0,0.0,22
+700518,2024-09-18 04:12:34,control,mobile,returning,Paid Search,US,1,0,0,0,0.0,17
+700519,2024-09-26 21:40:50,control,mobile,new,Paid Search,US,1,0,0,0,0.0,25
+700520,2024-09-10 17:56:23,control,mobile,new,Direct,US,1,0,0,0,0.0,9
+700521,2024-09-06 04:24:47,control,mobile,new,Email,UK,1,1,0,0,0.0,5
+700522,2024-09-04 20:03:12,control,mobile,new,Paid Search,US,1,0,0,0,0.0,3
+700523,2024-09-07 04:36:26,treatment,desktop,new,Paid Search,AU,1,1,1,0,0.0,6
+700524,2024-09-23 05:48:56,control,mobile,new,Paid Search,AU,1,0,0,0,0.0,22
+700525,2024-09-27 08:53:22,treatment,mobile,returning,Social,US,1,1,1,0,0.0,26
+700526,2024-09-05 11:55:49,control,desktop,returning,Email,US,1,0,0,0,0.0,4
+700527,2024-09-16 05:11:36,control,mobile,returning,Organic,US,1,0,0,0,0.0,15
+700528,2024-09-05 02:06:25,treatment,mobile,returning,Organic,US,1,0,0,0,0.0,4
+700529,2024-09-25 02:59:04,treatment,mobile,new,Organic,CA,1,0,0,0,0.0,24
+700530,2024-09-05 00:07:55,treatment,mobile,new,Organic,US,1,1,1,1,72.69,4
+700531,2024-09-19 15:06:01,control,mobile,returning,Paid Search,CA,1,0,0,0,0.0,18
+700532,2024-09-04 10:48:31,treatment,desktop,new,Paid Search,US,1,0,0,0,0.0,3
+700533,2024-09-22 07:25:19,treatment,mobile,returning,Paid Search,US,1,0,0,0,0.0,21
+700534,2024-09-27 11:29:22,control,desktop,new,Direct,UK,1,0,0,0,0.0,26
+700535,2024-09-22 02:04:03,control,desktop,new,Organic,CA,1,0,0,0,0.0,21
+700536,2024-09-09 19:29:52,control,desktop,returning,Paid Search,US,1,0,0,0,0.0,8
+700537,2024-09-25 15:21:49,treatment,mobile,returning,Organic,UK,1,0,0,0,0.0,24
+700538,2024-09-10 21:28:49,treatment,desktop,returning,Email,US,1,0,0,0,0.0,9
+700539,2024-09-23 02:43:20,control,mobile,returning,Direct,US,1,1,0,0,0.0,22
+700540,2024-09-25 02:35:27,treatment,mobile,new,Organic,US,1,0,0,0,0.0,24
+700541,2024-09-15 17:54:37,treatment,desktop,new,Paid Search,US,1,0,0,0,0.0,14
+700542,2024-09-19 14:56:28,treatment,mobile,new,Email,US,1,0,0,0,0.0,18
+700543,2024-09-25 00:35:53,control,mobile,new,Paid Search,CA,1,0,0,0,0.0,24
+700544,2024-09-07 11:52:12,treatment,desktop,new,Email,US,1,0,0,0,0.0,6
+700545,2024-09-02 10:43:07,treatment,mobile,returning,Social,US,1,0,0,0,0.0,1
+700546,2024-09-14 14:55:20,treatment,mobile,new,Email,CA,1,0,0,0,0.0,13
+700547,2024-09-07 02:09:27,control,mobile,new,Social,US,1,0,0,0,0.0,6
+700548,2024-09-26 15:37:04,treatment,mobile,new,Organic,US,1,0,0,0,0.0,25
+700549,2024-09-26 10:39:59,control,mobile,returning,Paid Search,US,1,0,0,0,0.0,25
+700550,2024-09-12 10:37:23,treatment,desktop,new,Paid Search,CA,1,0,0,0,0.0,11
+700551,2024-09-10 21:30:54,control,desktop,new,Paid Search,US,1,0,0,0,0.0,9
+700552,2024-09-21 06:59:43,treatment,mobile,new,Paid Search,AU,1,0,0,0,0.0,20
+700553,2024-09-14 14:27:03,control,desktop,new,Organic,US,1,0,0,0,0.0,13
+700554,2024-09-04 23:10:38,control,mobile,returning,Direct,AU,1,1,0,0,0.0,3
+700555,2024-09-20 03:18:02,treatment,mobile,new,Paid Search,AU,1,1,1,0,0.0,19
+700556,2024-09-22 23:00:16,control,desktop,new,Email,US,1,0,0,0,0.0,21
+700557,2024-09-03 02:17:01,treatment,mobile,returning,Email,US,1,0,0,0,0.0,2
+700558,2024-09-23 04:30:22,treatment,desktop,new,Social,CA,1,0,0,0,0.0,22
+700559,2024-09-16 01:42:14,control,mobile,new,Social,US,1,0,0,0,0.0,15
+700560,2024-09-25 05:43:14,treatment,mobile,new,Paid Search,US,1,0,0,0,0.0,24
+700561,2024-09-25 13:34:12,treatment,desktop,new,Direct,US,1,1,0,0,0.0,24
+700562,2024-09-20 13:14:05,control,mobile,new,Organic,US,1,0,0,0,0.0,19
+700563,2024-09-11 23:28:28,treatment,mobile,returning,Paid Search,CA,1,0,0,0,0.0,10
+700564,2024-09-12 06:35:48,treatment,desktop,new,Paid Search,US,1,1,1,0,0.0,11
+700565,2024-09-22 06:02:18,treatment,mobile,returning,Social,CA,1,1,1,1,26.77,21
+700566,2024-09-03 20:06:39,control,desktop,new,Email,UK,1,0,0,0,0.0,2
+700567,2024-09-08 16:10:15,control,mobile,returning,Organic,UK,1,0,0,0,0.0,7
+700568,2024-09-16 21:47:47,treatment,mobile,returning,Organic,US,1,0,0,0,0.0,15
+700569,2024-09-28 12:51:03,control,mobile,returning,Email,AU,1,0,0,0,0.0,27
+700570,2024-09-23 21:41:13,control,mobile,returning,Organic,US,1,1,0,0,0.0,22
+700571,2024-09-24 11:42:32,treatment,mobile,new,Paid Search,US,1,0,0,0,0.0,23
+700572,2024-09-07 13:46:15,control,desktop,new,Direct,US,1,0,0,0,0.0,6
+700573,2024-09-09 00:54:14,control,mobile,new,Organic,US,1,1,0,0,0.0,8
+700574,2024-09-09 18:38:57,control,mobile,new,Organic,US,1,0,0,0,0.0,8
+700575,2024-09-22 00:22:08,control,mobile,new,Organic,UK,1,1,0,0,0.0,21
+700576,2024-09-17 05:27:33,control,desktop,new,Social,UK,1,0,0,0,0.0,16
+700577,2024-09-07 09:42:57,control,mobile,new,Direct,CA,1,1,0,0,0.0,6
+700578,2024-09-22 06:36:13,control,mobile,new,Organic,US,1,1,0,0,0.0,21
+700579,2024-09-19 12:38:35,control,desktop,new,Organic,UK,1,1,0,0,0.0,18
+700580,2024-09-27 12:34:08,treatment,mobile,new,Paid Search,UK,1,0,0,0,0.0,26
+700581,2024-09-17 20:58:39,control,mobile,returning,Email,US,1,0,0,0,0.0,16
+700582,2024-09-05 16:41:15,treatment,desktop,new,Social,US,1,1,1,0,0.0,4
+700583,2024-09-26 09:41:28,treatment,mobile,new,Social,US,1,0,0,0,0.0,25
+700584,2024-09-07 19:00:46,control,mobile,new,Organic,AU,1,0,0,0,0.0,6
+700585,2024-09-03 19:22:17,control,mobile,returning,Direct,CA,1,0,0,0,0.0,2
+700586,2024-09-24 22:12:54,control,desktop,new,Paid Search,US,1,0,0,0,0.0,23
+700587,2024-09-14 04:26:40,treatment,mobile,new,Email,US,1,0,0,0,0.0,13
+700588,2024-09-20 00:48:05,control,desktop,new,Paid Search,US,1,0,0,0,0.0,19
+700589,2024-09-05 15:46:31,treatment,mobile,new,Social,US,1,0,0,0,0.0,4
+700590,2024-09-22 22:02:49,control,mobile,new,Social,US,1,0,0,0,0.0,21
+700591,2024-09-13 10:26:55,treatment,desktop,new,Organic,CA,1,0,0,0,0.0,12
+700592,2024-09-29 13:41:01,treatment,desktop,new,Direct,US,1,1,0,0,0.0,28
+700593,2024-09-19 05:51:20,treatment,mobile,new,Direct,US,1,0,0,0,0.0,18
+700594,2024-09-28 02:08:29,control,desktop,new,Direct,UK,1,0,0,0,0.0,27
+700595,2024-09-24 16:19:33,control,mobile,new,Social,UK,1,0,0,0,0.0,23
+700596,2024-09-25 01:26:19,control,mobile,new,Direct,US,1,1,1,0,0.0,24
+700597,2024-09-04 22:02:15,treatment,mobile,new,Paid Search,CA,1,0,0,0,0.0,3
+700599,2024-09-18 18:40:04,control,desktop,returning,Paid Search,UK,1,1,0,0,0.0,17
+700600,2024-09-13 10:39:50,treatment,desktop,new,Email,AU,1,0,0,0,0.0,12
+700601,2024-09-10 11:54:25,treatment,mobile,returning,Email,CA,1,1,1,1,97.32,9
+700602,2024-09-19 07:23:23,control,mobile,new,Email,UK,1,1,1,0,0.0,18
+700603,2024-09-07 03:50:03,control,desktop,returning,Paid Search,US,1,0,0,0,0.0,6
+700604,2024-09-07 18:44:14,treatment,desktop,returning,Paid Search,CA,1,0,0,0,0.0,6
+700605,2024-09-26 13:27:48,treatment,mobile,new,Direct,US,1,1,0,0,0.0,25
+700606,2024-09-23 06:11:32,control,mobile,new,Email,US,1,0,0,0,0.0,22
+700607,2024-09-18 02:08:16,control,desktop,new,Email,US,1,0,0,0,0.0,17
+700608,2024-09-23 09:26:17,treatment,desktop,returning,Organic,US,1,0,0,0,0.0,22
+700609,2024-09-11 04:35:14,control,mobile,new,Social,US,1,0,0,0,0.0,10
+700610,2024-09-22 23:48:34,control,mobile,returning,Email,CA,1,0,0,0,0.0,21
+700611,2024-09-07 08:06:21,treatment,mobile,new,Organic,US,1,0,0,0,0.0,6
+700612,2024-09-14 13:09:13,control,desktop,new,Email,US,1,1,0,0,0.0,13
+700613,2024-09-06 08:55:05,control,mobile,new,Organic,US,1,1,0,0,0.0,5
+700614,2024-09-12 03:51:30,treatment,mobile,new,Direct,US,1,1,1,0,0.0,11
+700615,2024-09-11 09:47:50,treatment,mobile,new,Organic,UK,1,0,0,0,0.0,10
+700616,2024-09-13 09:05:28,control,desktop,returning,Email,US,1,0,0,0,0.0,12
+700617,2024-09-15 02:47:37,control,mobile,new,Social,US,1,1,1,0,0.0,14
+700618,2024-09-02 16:11:45,control,desktop,new,Direct,US,1,0,0,0,0.0,1
+700619,2024-09-11 21:50:08,control,mobile,new,Paid Search,AU,1,0,0,0,0.0,10
+700620,2024-09-25 16:46:54,control,desktop,new,Social,AU,1,0,0,0,0.0,24
+700621,2024-09-14 12:02:30,control,mobile,returning,Social,US,1,0,0,0,0.0,13
+700622,2024-09-17 23:53:25,control,mobile,new,Social,US,1,0,0,0,0.0,16
+700623,2024-09-04 17:55:08,treatment,mobile,returning,Organic,US,1,1,0,0,0.0,3
+700624,2024-09-12 02:40:30,treatment,mobile,new,Organic,CA,1,1,0,0,0.0,11
+700625,2024-09-29 15:21:09,control,mobile,new,Social,US,1,0,0,0,0.0,28
+700626,2024-09-17 09:15:00,control,mobile,returning,Organic,US,1,1,1,0,0.0,16
+700627,2024-09-02 11:14:29,treatment,desktop,returning,Social,CA,1,0,0,0,0.0,1
+700628,2024-09-22 05:54:58,treatment,mobile,returning,Direct,US,1,1,1,1,117.24,21
+700629,2024-09-23 02:39:54,control,mobile,new,Organic,UK,1,1,1,1,62.63,22
+700630,2024-09-12 20:45:58,control,mobile,new,Paid Search,US,1,0,0,0,0.0,11
+700631,2024-09-02 12:01:13,treatment,mobile,new,Paid Search,US,1,1,1,0,0.0,1
+700632,2024-09-25 14:30:22,treatment,mobile,new,Organic,US,1,0,0,0,0.0,24
+700633,2024-09-09 22:41:12,control,desktop,new,Email,US,1,0,0,0,0.0,8
+700634,2024-09-27 21:20:46,control,mobile,returning,Paid Search,UK,1,0,0,0,0.0,26
+700635,2024-09-12 18:13:10,control,mobile,new,Social,UK,1,1,0,0,0.0,11
+700636,2024-09-12 16:31:34,treatment,mobile,returning,Organic,US,1,0,0,0,0.0,11
+700637,2024-09-24 15:37:30,treatment,desktop,returning,Organic,UK,1,1,1,1,43.6,23
+700638,2024-09-05 23:38:10,treatment,mobile,new,Social,CA,1,1,1,1,62.32,4
+700639,2024-09-02 13:08:25,treatment,mobile,returning,Paid Search,US,1,0,0,0,0.0,1
+700640,2024-09-23 11:37:53,treatment,desktop,new,Paid Search,AU,1,1,1,0,0.0,22
+700641,2024-09-27 13:55:01,treatment,mobile,new,Organic,US,1,0,0,0,0.0,26
+700642,2024-09-29 09:12:58,treatment,desktop,new,Paid Search,US,1,0,0,0,0.0,28
+700643,2024-09-05 06:06:52,control,mobile,new,Direct,US,1,0,0,0,0.0,4
+700644,2024-09-06 17:32:01,control,mobile,new,Organic,US,1,0,0,0,0.0,5
+700645,2024-09-11 12:21:52,treatment,mobile,new,Organic,US,1,1,0,0,0.0,10
+700646,2024-09-21 21:31:37,control,mobile,new,Organic,UK,1,0,0,0,0.0,20
+700647,2024-09-27 17:55:08,control,mobile,returning,Organic,CA,1,0,0,0,0.0,26
+700648,2024-09-25 06:06:33,control,mobile,new,Direct,US,1,1,0,0,0.0,24
+700649,2024-09-12 07:10:19,treatment,mobile,returning,Organic,UK,1,0,0,0,0.0,11
+700650,2024-09-27 02:57:58,treatment,mobile,new,Email,US,1,1,1,0,0.0,26
+700651,2024-09-09 11:36:03,treatment,desktop,new,Organic,US,1,0,0,0,0.0,8
+700652,2024-09-05 17:48:46,treatment,mobile,returning,Paid Search,US,1,0,0,0,0.0,4
+700653,2024-09-14 01:10:53,treatment,desktop,new,Social,US,1,0,0,0,0.0,13
+700654,2024-09-04 13:20:34,treatment,mobile,new,Email,US,1,0,0,0,0.0,3
+700655,2024-09-21 19:16:54,control,mobile,new,Organic,US,1,0,0,0,0.0,20
+700656,2024-09-29 14:46:04,control,desktop,new,Email,CA,1,1,1,0,0.0,28
+700657,2024-09-05 07:48:59,control,mobile,new,Organic,US,1,1,0,0,0.0,4
+700658,2024-09-05 23:08:22,treatment,desktop,returning,Social,UK,1,1,0,0,0.0,4
+700659,2024-09-06 23:48:23,treatment,desktop,returning,Paid Search,US,1,1,0,0,0.0,5
+700660,2024-09-06 19:55:12,treatment,desktop,new,Organic,CA,1,1,0,0,0.0,5
+700661,2024-09-16 11:49:32,control,desktop,returning,Organic,US,1,0,0,0,0.0,15
+700662,2024-09-18 05:46:45,control,desktop,new,Social,US,1,0,0,0,0.0,17
+700663,2024-09-28 07:21:26,control,desktop,returning,Social,US,1,0,0,0,0.0,27
+700664,2024-09-14 10:00:36,treatment,desktop,returning,Social,US,1,0,0,0,0.0,13
+700665,2024-09-27 13:24:03,treatment,desktop,returning,Social,US,1,1,0,0,0.0,26
+700666,2024-09-23 12:53:00,control,mobile,returning,Paid Search,US,1,0,0,0,0.0,22
+700667,2024-09-25 21:53:24,control,mobile,returning,Email,US,1,0,0,0,0.0,24
+700668,2024-09-07 16:45:04,treatment,desktop,new,Email,AU,1,0,0,0,0.0,6
+700669,2024-09-14 03:38:47,treatment,desktop,returning,Social,US,1,1,1,1,76.09,13
+700670,2024-09-27 16:43:04,control,mobile,new,Social,US,1,0,0,0,0.0,26
+700671,2024-09-23 21:16:28,control,mobile,new,Organic,US,1,0,0,0,0.0,22
+700672,2024-09-08 00:52:51,control,mobile,new,Direct,CA,1,0,0,0,0.0,7
+700673,2024-09-25 01:31:37,control,desktop,new,Direct,UK,1,0,0,0,0.0,24
+700674,2024-09-23 22:49:10,control,desktop,new,Social,CA,1,0,0,0,0.0,22
+700675,2024-09-06 21:08:02,control,mobile,new,Email,US,1,0,0,0,0.0,5
+700676,2024-09-03 16:43:43,control,mobile,new,Social,US,1,0,0,0,0.0,2
+700677,2024-09-09 12:29:55,control,mobile,returning,Paid Search,CA,1,0,0,0,0.0,8
+700678,2024-09-15 11:07:45,control,desktop,new,Email,US,1,0,0,0,0.0,14
+700679,2024-09-06 12:45:53,treatment,mobile,returning,Paid Search,US,1,1,1,0,0.0,5
+700680,2024-09-02 01:46:22,treatment,mobile,new,Organic,US,1,1,0,0,0.0,1
+700681,2024-09-05 03:16:41,control,mobile,returning,Social,CA,1,1,1,0,0.0,4
+700682,2024-09-10 17:49:35,control,mobile,new,Organic,UK,1,0,0,0,0.0,9
+700683,2024-09-12 18:56:54,treatment,desktop,new,Paid Search,UK,1,0,0,0,0.0,11
+700684,2024-09-10 01:53:38,treatment,mobile,new,Email,UK,1,0,0,0,0.0,9
+700685,2024-09-14 16:29:25,treatment,mobile,new,Direct,US,1,0,0,0,0.0,13
+700686,2024-09-22 13:49:53,control,desktop,new,Direct,US,1,0,0,0,0.0,21
+700687,2024-09-08 19:27:38,control,mobile,new,Organic,US,1,0,0,0,0.0,7
+700688,2024-09-14 16:10:04,treatment,mobile,new,Social,US,1,1,1,0,0.0,13
+700689,2024-09-22 14:24:25,control,mobile,new,Social,US,1,0,0,0,0.0,21
+700690,2024-09-03 08:49:10,control,desktop,new,Email,US,1,0,0,0,0.0,2
+700691,2024-09-28 17:43:50,control,desktop,returning,Social,US,1,0,0,0,0.0,27
+700693,2024-09-10 06:28:28,control,mobile,new,Organic,US,1,0,0,0,0.0,9
+700694,2024-09-26 00:09:52,control,mobile,new,Direct,AU,1,0,0,0,0.0,25
+700695,2024-09-09 22:08:55,treatment,mobile,new,Email,US,1,0,0,0,0.0,8
+700696,2024-09-27 17:19:49,treatment,desktop,new,Paid Search,US,1,0,0,0,0.0,26
+700697,2024-09-20 01:08:31,treatment,mobile,new,Social,US,1,0,0,0,0.0,19
+700698,2024-09-08 00:09:21,treatment,mobile,new,Email,CA,1,0,0,0,0.0,7
+700699,2024-09-03 20:11:44,treatment,mobile,new,Paid Search,US,1,1,1,1,51.11,2
+700700,2024-09-13 21:08:07,control,mobile,returning,Direct,US,1,0,0,0,0.0,12
+700701,2024-09-22 07:01:53,control,desktop,new,Direct,US,1,1,1,1,41.63,21
+700702,2024-09-08 00:07:12,treatment,desktop,returning,Organic,US,1,0,0,0,0.0,7
+700703,2024-09-16 00:10:36,treatment,mobile,returning,Direct,US,1,0,0,0,0.0,15
+700704,2024-09-05 20:18:46,treatment,mobile,new,Paid Search,CA,1,1,0,0,0.0,4
+700705,2024-09-13 09:51:51,treatment,desktop,new,Organic,US,1,0,0,0,0.0,12
+700706,2024-09-02 19:58:46,treatment,mobile,new,Email,UK,1,0,0,0,0.0,1
+700707,2024-09-29 22:55:28,treatment,desktop,new,Social,US,1,0,0,0,0.0,28
+700708,2024-09-16 08:36:01,treatment,mobile,new,Organic,US,1,0,0,0,0.0,15
+700709,2024-09-25 12:49:52,treatment,mobile,returning,Direct,US,1,0,0,0,0.0,24
+700710,2024-09-05 21:23:24,treatment,mobile,returning,Paid Search,US,1,0,0,0,0.0,4
+700711,2024-09-06 20:55:38,control,desktop,returning,Paid Search,AU,1,0,0,0,0.0,5
+700712,2024-09-06 01:18:41,treatment,mobile,new,Organic,CA,1,0,0,0,0.0,5
+700713,2024-09-17 04:13:44,control,mobile,new,Direct,UK,1,0,0,0,0.0,16
+700714,2024-09-26 11:20:23,control,mobile,returning,Organic,US,1,0,0,0,0.0,25
+700715,2024-09-19 04:49:08,treatment,desktop,returning,Social,US,1,0,0,0,0.0,18
+700716,2024-09-15 11:33:14,control,mobile,new,Email,US,1,0,0,0,0.0,14
+700717,2024-09-28 02:39:02,control,mobile,new,Paid Search,UK,1,0,0,0,0.0,27
+700718,2024-09-07 23:22:09,control,mobile,new,Organic,US,1,1,1,0,0.0,6
+700719,2024-09-06 22:17:25,treatment,desktop,returning,Organic,CA,1,0,0,0,0.0,5
+700720,2024-09-20 16:56:32,treatment,mobile,new,Organic,AU,1,0,0,0,0.0,19
+700721,2024-09-25 00:52:49,control,mobile,new,Social,US,1,0,0,0,0.0,24
+700722,2024-09-09 14:01:06,control,mobile,new,Organic,UK,1,0,0,0,0.0,8
+700723,2024-09-09 19:23:37,control,mobile,new,Social,US,1,1,0,0,0.0,8
+700724,2024-09-16 00:25:21,control,desktop,new,Paid Search,UK,1,1,0,0,0.0,15
+700725,2024-09-23 18:02:19,treatment,mobile,new,Organic,US,1,1,0,0,0.0,22
+700726,2024-09-09 04:18:39,control,mobile,new,Direct,AU,1,0,0,0,0.0,8
+700727,2024-09-25 19:14:13,treatment,desktop,returning,Direct,US,1,0,0,0,0.0,24
+700728,2024-09-16 08:21:03,treatment,mobile,new,Direct,UK,1,0,0,0,0.0,15
+700729,2024-09-21 11:35:34,treatment,mobile,returning,Direct,US,1,0,0,0,0.0,20
+700730,2024-09-19 13:16:05,treatment,mobile,new,Social,US,1,1,0,0,0.0,18
+700731,2024-09-15 17:17:29,control,mobile,new,Organic,US,1,1,0,0,0.0,14
+700732,2024-09-17 04:00:00,control,mobile,returning,Email,CA,1,1,0,0,0.0,16
+700733,2024-09-29 10:46:58,treatment,desktop,returning,Social,UK,1,0,0,0,0.0,28
+700734,2024-09-13 11:52:58,treatment,mobile,returning,Organic,US,1,0,0,0,0.0,12
+700735,2024-09-28 17:14:43,treatment,mobile,new,Email,UK,1,0,0,0,0.0,27
+700736,2024-09-24 17:11:31,treatment,mobile,new,Email,US,1,1,1,0,0.0,23
+700737,2024-09-07 18:57:25,control,mobile,new,Social,US,1,0,0,0,0.0,6
+700738,2024-09-26 06:29:54,control,mobile,new,Direct,US,1,1,0,0,0.0,25
+700739,2024-09-12 16:21:33,control,mobile,returning,Paid Search,US,1,0,0,0,0.0,11
+700740,2024-09-07 11:38:48,treatment,mobile,new,Direct,UK,1,1,1,0,0.0,6
+700741,2024-09-09 10:30:18,treatment,mobile,returning,Paid Search,US,1,1,0,0,0.0,8
+700742,2024-09-05 14:11:43,treatment,desktop,new,Paid Search,UK,1,1,1,1,63.47,4
+700743,2024-09-11 08:18:23,control,desktop,new,Paid Search,UK,1,1,1,0,0.0,10
+700744,2024-09-05 08:44:55,control,mobile,new,Organic,UK,1,1,0,0,0.0,4
+700745,2024-09-17 08:21:29,control,desktop,returning,Direct,UK,1,0,0,0,0.0,16
+700746,2024-09-29 03:05:22,control,desktop,new,Paid Search,UK,1,0,0,0,0.0,28
+700747,2024-09-28 05:04:01,control,mobile,returning,Paid Search,AU,1,0,0,0,0.0,27
+700748,2024-09-28 06:05:21,treatment,desktop,new,Social,US,1,0,0,0,0.0,27
+700749,2024-09-08 14:17:23,control,mobile,new,Organic,US,1,0,0,0,0.0,7
+700750,2024-09-08 22:48:47,treatment,desktop,new,Email,US,1,1,1,1,88.8,7
+700751,2024-09-20 06:42:51,treatment,desktop,returning,Social,CA,1,0,0,0,0.0,19
+700752,2024-09-29 19:49:07,control,desktop,returning,Social,US,1,0,0,0,0.0,28
+700753,2024-09-25 05:13:41,treatment,mobile,returning,Email,US,1,0,0,0,0.0,24
+700754,2024-09-07 08:43:40,control,mobile,returning,Paid Search,US,1,0,0,0,0.0,6
+700755,2024-09-22 22:09:41,treatment,mobile,returning,Email,US,1,0,0,0,0.0,21
+700756,2024-09-16 01:05:22,control,desktop,new,Social,US,1,0,0,0,0.0,15
+700757,2024-09-14 03:26:48,treatment,mobile,new,Paid Search,UK,1,1,1,1,91.72,13
+700758,2024-09-15 10:00:10,control,desktop,returning,Organic,US,1,0,0,0,0.0,14
+700759,2024-09-17 11:45:41,treatment,mobile,new,Email,UK,1,0,0,0,0.0,16
+700760,2024-09-27 00:58:56,control,mobile,returning,Paid Search,CA,1,0,0,0,0.0,26
+700761,2024-09-24 04:00:43,treatment,mobile,returning,Social,US,1,0,0,0,0.0,23
+700762,2024-09-03 14:30:16,treatment,mobile,new,Direct,US,1,0,0,0,0.0,2
+700763,2024-09-23 12:21:36,control,mobile,returning,Organic,US,1,0,0,0,0.0,22
+700764,2024-09-10 20:30:24,control,mobile,new,Organic,UK,1,0,0,0,0.0,9
+700765,2024-09-11 06:57:12,control,desktop,new,Organic,CA,1,1,0,0,0.0,10
+700766,2024-09-18 15:31:51,control,mobile,new,Organic,US,1,0,0,0,0.0,17
+700767,2024-09-29 22:17:42,treatment,desktop,new,Paid Search,US,1,0,0,0,0.0,28
+700768,2024-09-03 16:40:13,treatment,desktop,new,Paid Search,US,1,0,0,0,0.0,2
+700769,2024-09-16 12:11:07,control,mobile,new,Paid Search,US,1,0,0,0,0.0,15
+700770,2024-09-08 20:25:48,treatment,desktop,returning,Email,AU,1,1,0,0,0.0,7
+700771,2024-09-27 04:13:08,treatment,mobile,new,Organic,AU,1,1,1,1,67.02,26
+700772,2024-09-15 21:34:23,control,mobile,new,Paid Search,US,1,0,0,0,0.0,14
+700773,2024-09-25 23:33:50,treatment,mobile,new,Social,US,1,0,0,0,0.0,24
+700774,2024-09-26 00:48:53,treatment,mobile,returning,Paid Search,US,1,1,1,0,0.0,25
+700775,2024-09-04 19:08:42,control,desktop,returning,Organic,UK,1,1,0,0,0.0,3
+700776,2024-09-23 09:14:32,control,mobile,new,Social,US,1,0,0,0,0.0,22
+700777,2024-09-24 19:42:16,treatment,desktop,new,Paid Search,UK,1,1,0,0,0.0,23
+700778,2024-09-25 21:25:42,treatment,desktop,returning,Social,CA,1,0,0,0,0.0,24
+700779,2024-09-29 16:33:12,control,desktop,new,Social,US,1,0,0,0,0.0,28
+700780,2024-09-23 23:55:20,treatment,mobile,new,Social,US,1,0,0,0,0.0,22
+700781,2024-09-25 13:59:38,treatment,mobile,returning,Paid Search,UK,1,1,1,1,53.38,24
+700782,2024-09-21 04:35:52,treatment,desktop,returning,Organic,US,1,1,0,0,0.0,20
+700783,2024-09-10 10:19:21,treatment,desktop,returning,Social,US,1,0,0,0,0.0,9
+700784,2024-09-25 15:46:19,control,desktop,returning,Direct,US,1,1,1,1,76.5,24
+700785,2024-09-21 22:51:44,control,mobile,new,Email,US,1,1,0,0,0.0,20
+700786,2024-09-21 23:20:21,control,desktop,new,Organic,AU,1,0,0,0,0.0,20
+700787,2024-09-29 08:30:29,treatment,desktop,new,Social,CA,1,1,1,0,0.0,28
+700788,2024-09-22 21:33:12,control,mobile,returning,Email,UK,1,0,0,0,0.0,21
+700789,2024-09-11 17:39:33,treatment,desktop,new,Paid Search,US,1,1,0,0,0.0,10
+700790,2024-09-10 02:42:49,control,mobile,new,Direct,US,1,0,0,0,0.0,9
+700791,2024-09-11 17:48:59,treatment,mobile,new,Email,CA,1,1,0,0,0.0,10
+700792,2024-09-06 04:07:08,treatment,mobile,new,Paid Search,US,1,0,0,0,0.0,5
+700793,2024-09-04 02:44:13,treatment,desktop,new,Organic,US,1,0,0,0,0.0,3
+700794,2024-09-23 02:55:49,control,mobile,new,Paid Search,US,1,0,0,0,0.0,22
+700795,2024-09-23 10:00:08,treatment,mobile,new,Paid Search,UK,1,0,0,0,0.0,22
+700796,2024-09-06 04:53:57,treatment,mobile,new,Social,US,1,0,0,0,0.0,5
+700797,2024-09-13 06:58:50,treatment,mobile,new,Direct,US,1,0,0,0,0.0,12
+700798,2024-09-27 04:23:35,treatment,desktop,new,Organic,US,1,1,1,0,0.0,26
+700799,2024-09-25 17:20:53,control,mobile,new,Social,UK,1,0,0,0,0.0,24
+700800,2024-09-18 00:42:18,treatment,mobile,new,Direct,US,1,0,0,0,0.0,17
+700801,2024-09-29 18:15:28,treatment,desktop,new,Email,AU,1,1,1,1,30.93,28
+700802,2024-09-11 19:53:55,treatment,mobile,returning,Direct,US,1,0,0,0,0.0,10
+700803,2024-09-25 03:10:28,treatment,desktop,returning,Direct,CA,1,0,0,0,0.0,24
+700804,2024-09-28 12:52:07,treatment,desktop,new,Paid Search,US,1,1,0,0,0.0,27
+700805,2024-09-18 16:40:54,treatment,mobile,new,Paid Search,US,1,0,0,0,0.0,17
+700806,2024-09-06 17:39:15,control,desktop,new,Email,CA,1,1,1,0,0.0,5
+700807,2024-09-10 20:25:36,treatment,mobile,new,Direct,US,1,0,0,0,0.0,9
+700808,2024-09-16 16:03:00,control,mobile,new,Organic,UK,1,0,0,0,0.0,15
+700809,2024-09-09 22:38:36,control,mobile,returning,Email,US,1,0,0,0,0.0,8
+700810,2024-09-04 19:18:44,control,desktop,new,Social,UK,1,0,0,0,0.0,3
+700811,2024-09-06 21:40:01,treatment,desktop,new,Direct,US,1,0,0,0,0.0,5
+700812,2024-09-29 00:09:04,control,mobile,new,Organic,US,1,0,0,0,0.0,28
+700813,2024-09-12 17:18:44,control,mobile,new,Organic,US,1,0,0,0,0.0,11
+700814,2024-09-18 10:59:18,treatment,mobile,new,Social,UK,1,1,1,1,26.26,17
+700815,2024-09-14 22:25:27,treatment,mobile,new,Paid Search,AU,1,0,0,0,0.0,13
+700816,2024-09-24 06:38:31,treatment,mobile,returning,Social,UK,1,0,0,0,0.0,23
+700817,2024-09-04 02:38:32,treatment,mobile,returning,Direct,US,1,0,0,0,0.0,3
+700818,2024-09-09 22:35:30,control,mobile,returning,Direct,US,1,1,1,0,0.0,8
+700819,2024-09-18 02:37:19,treatment,desktop,returning,Paid Search,US,1,1,1,0,0.0,17
+700820,2024-09-24 14:09:35,control,mobile,new,Organic,AU,1,0,0,0,0.0,23
+700821,2024-09-14 09:31:17,treatment,desktop,returning,Email,US,1,0,0,0,0.0,13
+700822,2024-09-21 18:07:20,treatment,desktop,new,Paid Search,US,1,1,0,0,0.0,20
+700823,2024-09-24 03:26:38,control,desktop,new,Organic,US,1,0,0,0,0.0,23
+700824,2024-09-20 02:27:02,treatment,desktop,new,Paid Search,US,1,0,0,0,0.0,19
+700825,2024-09-24 14:49:04,treatment,mobile,returning,Paid Search,US,1,1,1,1,50.24,23
+700826,2024-09-28 06:55:16,control,mobile,returning,Paid Search,UK,1,0,0,0,0.0,27
+700827,2024-09-08 10:40:25,treatment,desktop,returning,Paid Search,US,1,0,0,0,0.0,7
+700828,2024-09-14 00:17:52,treatment,mobile,new,Paid Search,US,1,0,0,0,0.0,13
+700829,2024-09-08 02:23:52,treatment,mobile,new,Email,CA,1,0,0,0,0.0,7
+700830,2024-09-13 08:41:18,control,desktop,new,Direct,US,1,0,0,0,0.0,12
+700831,2024-09-02 11:12:12,control,mobile,new,Paid Search,UK,1,0,0,0,0.0,1
+700832,2024-09-21 08:04:51,control,mobile,new,Paid Search,US,1,1,1,0,0.0,20
+700833,2024-09-08 22:25:33,control,desktop,returning,Paid Search,US,1,0,0,0,0.0,7
+700834,2024-09-25 09:14:39,control,mobile,new,Direct,UK,1,0,0,0,0.0,24
+700835,2024-09-22 13:23:40,control,mobile,new,Paid Search,UK,1,0,0,0,0.0,21
+700836,2024-09-11 09:16:19,control,mobile,returning,Social,US,1,0,0,0,0.0,10
+700837,2024-09-14 15:03:01,control,mobile,new,Organic,AU,1,0,0,0,0.0,13
+700838,2024-09-20 16:48:31,control,mobile,returning,Paid Search,CA,1,1,1,0,0.0,19
+700839,2024-09-13 07:20:32,treatment,desktop,new,Social,US,1,0,0,0,0.0,12
+700840,2024-09-07 03:31:48,control,mobile,new,Organic,UK,1,0,0,0,0.0,6
+700841,2024-09-03 10:34:52,treatment,mobile,new,Organic,US,1,0,0,0,0.0,2
+700842,2024-09-17 13:12:09,treatment,desktop,new,Direct,UK,1,0,0,0,0.0,16
+700843,2024-09-16 16:48:49,treatment,mobile,new,Paid Search,UK,1,1,1,0,0.0,15
+700844,2024-09-23 01:02:30,control,mobile,new,Paid Search,UK,1,0,0,0,0.0,22
+700845,2024-09-05 03:57:11,control,mobile,new,Email,US,1,0,0,0,0.0,4
+700846,2024-09-03 19:27:07,control,desktop,returning,Social,UK,1,1,0,0,0.0,2
+700847,2024-09-22 02:10:00,treatment,mobile,new,Organic,US,1,0,0,0,0.0,21
+700848,2024-09-22 14:46:52,control,mobile,new,Email,UK,1,0,0,0,0.0,21
+700849,2024-09-24 08:24:27,control,mobile,returning,Organic,CA,1,0,0,0,0.0,23
+700850,2024-09-02 14:20:17,treatment,mobile,returning,Email,CA,1,0,0,0,0.0,1
+700851,2024-09-20 00:37:15,control,desktop,new,Social,US,1,1,1,0,0.0,19
+700852,2024-09-28 00:18:30,control,mobile,returning,Email,CA,1,1,0,0,0.0,27
+700853,2024-09-23 07:57:13,treatment,mobile,returning,Organic,US,1,1,0,0,0.0,22
+700854,2024-09-15 19:58:30,treatment,mobile,new,Social,US,1,1,1,1,92.32,14
+700855,2024-09-15 00:07:03,treatment,mobile,new,Paid Search,CA,1,0,0,0,0.0,14
+700856,2024-09-13 21:52:27,treatment,mobile,returning,Organic,CA,1,0,0,0,0.0,12
+700857,2024-09-03 21:12:24,treatment,desktop,returning,Paid Search,US,1,0,0,0,0.0,2
+700858,2024-09-22 02:42:07,treatment,desktop,returning,Paid Search,CA,1,1,1,0,0.0,21
+700859,2024-09-17 02:36:54,control,mobile,returning,Social,UK,1,0,0,0,0.0,16
+700860,2024-09-16 12:00:33,control,desktop,new,Direct,US,1,1,1,0,0.0,15
+700861,2024-09-28 17:25:38,control,mobile,new,Social,US,1,0,0,0,0.0,27
+700862,2024-09-22 16:26:53,treatment,mobile,returning,Organic,UK,1,0,0,0,0.0,21
+700863,2024-09-28 12:36:50,control,desktop,new,Social,US,1,0,0,0,0.0,27
+700864,2024-09-04 20:24:02,control,mobile,new,Organic,CA,1,0,0,0,0.0,3
+700865,2024-09-28 01:07:26,control,desktop,new,Organic,AU,1,0,0,0,0.0,27
+700866,2024-09-17 15:02:08,control,mobile,returning,Direct,US,1,0,0,0,0.0,16
+700867,2024-09-13 18:11:29,treatment,desktop,new,Direct,US,1,1,0,0,0.0,12
+700868,2024-09-17 23:34:04,control,mobile,returning,Email,US,1,0,0,0,0.0,16
+700869,2024-09-03 19:29:49,treatment,mobile,new,Direct,UK,1,0,0,0,0.0,2
+700870,2024-09-28 21:18:39,treatment,mobile,new,Email,US,1,0,0,0,0.0,27
+700871,2024-09-19 10:47:13,control,mobile,new,Email,AU,1,0,0,0,0.0,18
+700872,2024-09-03 16:17:15,control,mobile,returning,Organic,US,1,1,1,0,0.0,2
+700873,2024-09-27 23:21:10,control,desktop,returning,Social,UK,1,0,0,0,0.0,26
+700874,2024-09-14 23:35:45,control,mobile,new,Social,US,1,0,0,0,0.0,13
+700875,2024-09-05 17:09:46,treatment,mobile,new,Organic,UK,1,0,0,0,0.0,4
+700876,2024-09-19 07:49:02,treatment,mobile,new,Direct,UK,1,1,0,0,0.0,18
+700877,2024-09-03 05:44:27,treatment,mobile,returning,Paid Search,AU,1,1,0,0,0.0,2
+700878,2024-09-17 03:54:21,control,mobile,returning,Organic,AU,1,0,0,0,0.0,16
+700879,2024-09-23 21:14:12,control,mobile,new,Paid Search,US,1,1,0,0,0.0,22
+700880,2024-09-04 00:46:29,treatment,mobile,new,Organic,UK,1,0,0,0,0.0,3
+700881,2024-09-24 21:40:10,treatment,desktop,returning,Paid Search,US,1,0,0,0,0.0,23
+700882,2024-09-18 21:36:34,treatment,mobile,new,Email,US,1,0,0,0,0.0,17
+700883,2024-09-11 08:55:02,treatment,desktop,new,Direct,UK,1,0,0,0,0.0,10
+700884,2024-09-08 20:50:24,treatment,desktop,new,Organic,CA,1,1,1,1,87.67,7
+700885,2024-09-02 07:53:32,control,mobile,new,Email,CA,1,0,0,0,0.0,1
+700886,2024-09-07 07:54:36,control,mobile,new,Paid Search,AU,1,0,0,0,0.0,6
+700887,2024-09-09 17:40:18,control,mobile,new,Paid Search,US,1,1,0,0,0.0,8
+700888,2024-09-26 02:35:21,control,mobile,new,Social,US,1,1,1,0,0.0,25
+700889,2024-09-16 04:32:06,treatment,mobile,new,Social,CA,1,0,0,0,0.0,15
+700890,2024-09-07 02:05:54,control,mobile,returning,Organic,UK,1,1,1,0,0.0,6
+700891,2024-09-22 17:24:50,treatment,mobile,new,Email,US,1,0,0,0,0.0,21
+700892,2024-09-14 18:44:02,control,desktop,new,Organic,US,1,0,0,0,0.0,13
+700893,2024-09-25 02:27:49,control,desktop,returning,Paid Search,US,1,0,0,0,0.0,24
+700894,2024-09-23 19:42:15,control,mobile,new,Social,CA,1,0,0,0,0.0,22
+700895,2024-09-28 01:27:46,control,desktop,new,Social,US,1,0,0,0,0.0,27
+700896,2024-09-21 01:04:28,control,mobile,new,Direct,CA,1,1,0,0,0.0,20
+700897,2024-09-05 16:34:13,treatment,mobile,new,Direct,US,1,0,0,0,0.0,4
+700898,2024-09-17 02:04:06,control,mobile,returning,Paid Search,US,1,0,0,0,0.0,16
+700899,2024-09-13 07:44:48,treatment,mobile,new,Organic,UK,1,0,0,0,0.0,12
+700900,2024-09-24 03:57:36,control,desktop,new,Organic,US,1,0,0,0,0.0,23
+700901,2024-09-06 20:31:13,control,mobile,new,Social,US,1,1,1,0,0.0,5
+700902,2024-09-15 15:04:16,treatment,mobile,returning,Direct,UK,1,0,0,0,0.0,14
+700903,2024-09-25 04:32:12,treatment,desktop,new,Social,US,1,0,0,0,0.0,24
+700904,2024-09-19 18:30:39,control,mobile,returning,Direct,US,1,0,0,0,0.0,18
+700905,2024-09-03 16:46:01,control,mobile,new,Paid Search,US,1,1,1,0,0.0,2
+700906,2024-09-24 10:05:21,treatment,mobile,new,Email,US,1,1,1,0,0.0,23
+700907,2024-09-12 23:36:32,control,mobile,new,Email,US,1,1,0,0,0.0,11
+700908,2024-09-20 02:06:10,control,mobile,returning,Paid Search,US,1,0,0,0,0.0,19
+700909,2024-09-20 12:05:12,control,desktop,new,Organic,AU,1,1,0,0,0.0,19
+700910,2024-09-19 15:39:20,treatment,mobile,new,Organic,US,1,0,0,0,0.0,18
+700911,2024-09-13 15:30:42,control,mobile,new,Direct,US,1,0,0,0,0.0,12
+700912,2024-09-13 10:35:27,treatment,mobile,new,Email,US,1,1,0,0,0.0,12
+700913,2024-09-04 19:58:05,treatment,mobile,new,Organic,US,1,0,0,0,0.0,3
+700914,2024-09-17 21:37:00,treatment,mobile,new,Social,US,1,0,0,0,0.0,16
+700915,2024-09-10 22:39:26,control,mobile,new,Direct,CA,1,0,0,0,0.0,9
+700916,2024-09-13 08:28:33,control,mobile,new,Direct,US,1,0,0,0,0.0,12
+700917,2024-09-06 21:04:51,control,mobile,new,Direct,CA,1,0,0,0,0.0,5
+700918,2024-09-22 21:15:27,treatment,desktop,new,Email,UK,1,0,0,0,0.0,21
+700919,2024-09-27 10:00:38,treatment,mobile,new,Paid Search,UK,1,0,0,0,0.0,26
+700920,2024-09-12 14:35:06,treatment,desktop,returning,Email,US,1,0,0,0,0.0,11
+700921,2024-09-13 01:05:24,control,mobile,returning,Paid Search,CA,1,0,0,0,0.0,12
+700922,2024-09-15 20:13:31,treatment,mobile,new,Paid Search,US,1,1,0,0,0.0,14
+700923,2024-09-04 06:04:48,control,mobile,new,Organic,US,1,1,1,0,0.0,3
+700924,2024-09-23 12:20:20,treatment,mobile,new,Paid Search,UK,1,0,0,0,0.0,22
+700925,2024-09-26 12:07:18,treatment,mobile,new,Paid Search,US,1,0,0,0,0.0,25
+700926,2024-09-16 14:19:56,control,mobile,new,Social,US,1,1,0,0,0.0,15
+700927,2024-09-03 09:25:02,control,desktop,new,Paid Search,UK,1,0,0,0,0.0,2
+700928,2024-09-11 21:32:33,control,mobile,new,Email,US,1,1,1,0,0.0,10
+700929,2024-09-06 23:12:02,treatment,mobile,returning,Paid Search,UK,1,1,1,0,0.0,5
+700930,2024-09-25 18:13:30,treatment,mobile,new,Social,US,1,1,0,0,0.0,24
+700931,2024-09-24 09:53:02,control,mobile,new,Organic,US,1,0,0,0,0.0,23
+700932,2024-09-12 22:03:31,control,desktop,new,Paid Search,US,1,0,0,0,0.0,11
+700933,2024-09-12 01:32:19,treatment,mobile,new,Organic,US,1,0,0,0,0.0,11
+700934,2024-09-25 03:58:51,control,desktop,new,Paid Search,US,1,0,0,0,0.0,24
+700935,2024-09-04 15:51:37,control,desktop,returning,Social,US,1,0,0,0,0.0,3
+700936,2024-09-23 17:29:32,control,mobile,new,Social,US,1,0,0,0,0.0,22
+700937,2024-09-28 06:55:33,treatment,mobile,returning,Organic,US,1,0,0,0,0.0,27
+700938,2024-09-14 04:14:11,control,mobile,new,Organic,US,1,0,0,0,0.0,13
+700939,2024-09-23 23:23:17,control,mobile,returning,Organic,US,1,0,0,0,0.0,22
+700940,2024-09-21 08:02:24,control,mobile,returning,Email,US,1,1,1,0,0.0,20
+700941,2024-09-27 15:51:42,control,desktop,new,Organic,US,1,0,0,0,0.0,26
+700942,2024-09-02 00:42:49,treatment,mobile,new,Email,AU,1,0,0,0,0.0,1
+700943,2024-09-21 02:12:47,treatment,mobile,returning,Direct,US,1,0,0,0,0.0,20
+700944,2024-09-12 07:22:52,control,desktop,returning,Paid Search,US,1,1,1,1,46.01,11
+700945,2024-09-26 08:00:25,control,mobile,new,Organic,US,1,1,0,0,0.0,25
+700946,2024-09-26 22:03:31,control,desktop,new,Organic,US,1,0,0,0,0.0,25
+700947,2024-09-10 20:14:11,treatment,desktop,new,Direct,UK,1,0,0,0,0.0,9
+700948,2024-09-18 02:04:44,treatment,desktop,returning,Email,US,1,0,0,0,0.0,17
+700949,2024-09-15 00:59:28,control,mobile,new,Email,US,1,0,0,0,0.0,14
+700950,2024-09-17 10:05:10,control,mobile,new,Organic,US,1,1,1,0,0.0,16
+700951,2024-09-25 02:10:29,treatment,mobile,new,Email,US,1,0,0,0,0.0,24
+700952,2024-09-20 20:36:04,treatment,desktop,new,Direct,US,1,0,0,0,0.0,19
+700953,2024-09-23 07:42:16,control,mobile,new,Social,US,1,0,0,0,0.0,22
+700954,2024-09-20 15:09:00,treatment,mobile,returning,Social,CA,1,1,0,0,0.0,19
+700955,2024-09-09 01:54:38,treatment,desktop,returning,Direct,UK,1,1,1,0,0.0,8
+700956,2024-09-18 12:52:50,treatment,desktop,returning,Paid Search,US,1,1,0,0,0.0,17
+700957,2024-09-12 04:38:03,treatment,desktop,returning,Paid Search,US,1,0,0,0,0.0,11
+700958,2024-09-13 00:19:40,treatment,mobile,new,Email,CA,1,0,0,0,0.0,12
+700959,2024-09-05 09:07:09,control,desktop,new,Social,UK,1,0,0,0,0.0,4
+700960,2024-09-07 13:27:11,treatment,mobile,returning,Paid Search,US,1,1,1,1,56.3,6
+700961,2024-09-11 22:48:31,control,desktop,new,Paid Search,US,1,0,0,0,0.0,10
+700962,2024-09-10 09:25:07,control,mobile,new,Paid Search,CA,1,0,0,0,0.0,9
+700963,2024-09-19 04:30:26,control,desktop,new,Organic,US,1,0,0,0,0.0,18
+700964,2024-09-10 23:58:47,treatment,mobile,returning,Social,US,1,0,0,0,0.0,9
+700965,2024-09-08 03:14:34,control,desktop,new,Social,UK,1,0,0,0,0.0,7
+700966,2024-09-14 18:18:22,treatment,mobile,new,Social,US,1,1,0,0,0.0,13
+700967,2024-09-17 18:05:28,control,mobile,new,Organic,AU,1,0,0,0,0.0,16
+700968,2024-09-29 04:25:08,control,mobile,new,Organic,US,1,1,1,1,57.76,28
+700969,2024-09-16 03:23:54,treatment,desktop,new,Organic,US,1,1,1,0,0.0,15
+700970,2024-09-11 01:46:46,treatment,mobile,new,Paid Search,CA,1,0,0,0,0.0,10
+700971,2024-09-11 17:03:11,control,mobile,new,Email,UK,1,0,0,0,0.0,10
+700972,2024-09-14 22:35:45,control,mobile,new,Direct,US,1,0,0,0,0.0,13
+700973,2024-09-27 20:17:06,control,mobile,returning,Organic,US,1,1,0,0,0.0,26
+700974,2024-09-12 02:16:08,treatment,desktop,new,Social,UK,1,1,1,0,0.0,11
+700975,2024-09-08 17:09:38,control,mobile,new,Social,US,1,0,0,0,0.0,7
+700976,2024-09-18 02:15:16,treatment,desktop,returning,Organic,AU,1,0,0,0,0.0,17
+700977,2024-09-23 16:38:12,treatment,mobile,new,Paid Search,UK,1,0,0,0,0.0,22
+700978,2024-09-28 04:47:08,treatment,mobile,new,Paid Search,AU,1,0,0,0,0.0,27
+700979,2024-09-09 14:47:02,treatment,desktop,returning,Organic,US,1,1,1,0,0.0,8
+700980,2024-09-26 22:56:55,treatment,mobile,new,Paid Search,CA,1,1,0,0,0.0,25
+700981,2024-09-25 09:36:18,treatment,mobile,new,Paid Search,UK,1,1,1,0,0.0,24
+700982,2024-09-12 22:37:28,treatment,mobile,new,Social,UK,1,0,0,0,0.0,11
+700983,2024-09-11 09:52:55,treatment,desktop,new,Paid Search,US,1,1,1,0,0.0,10
+700984,2024-09-09 12:07:03,control,mobile,new,Direct,UK,1,1,1,1,35.6,8
+700985,2024-09-10 06:54:54,control,mobile,new,Paid Search,US,1,0,0,0,0.0,9
+700986,2024-09-26 23:05:32,treatment,mobile,new,Direct,US,1,0,0,0,0.0,25
+700987,2024-09-10 16:56:09,treatment,desktop,returning,Paid Search,CA,1,0,0,0,0.0,9
+700988,2024-09-15 14:03:02,control,desktop,new,Organic,UK,1,0,0,0,0.0,14
+700989,2024-09-28 23:45:44,control,mobile,new,Paid Search,US,1,0,0,0,0.0,27
+700990,2024-09-21 14:54:36,control,desktop,new,Paid Search,US,1,0,0,0,0.0,20
+700991,2024-09-05 11:34:03,control,mobile,new,Paid Search,US,1,1,1,0,0.0,4
+700992,2024-09-04 16:22:36,treatment,mobile,new,Paid Search,US,1,0,0,0,0.0,3
+700993,2024-09-08 23:12:02,control,desktop,new,Paid Search,UK,1,0,0,0,0.0,7
+700994,2024-09-26 17:03:47,control,desktop,returning,Direct,CA,1,1,1,0,0.0,25
+700995,2024-09-08 19:02:16,treatment,mobile,returning,Direct,US,1,0,0,0,0.0,7
+700996,2024-09-10 05:21:51,treatment,desktop,new,Organic,US,1,1,0,0,0.0,9
+700997,2024-09-17 06:48:01,control,desktop,new,Paid Search,CA,1,0,0,0,0.0,16
+700998,2024-09-15 02:13:33,treatment,mobile,new,Social,US,1,0,0,0,0.0,14
+700999,2024-09-04 02:23:48,treatment,mobile,returning,Organic,UK,1,0,0,0,0.0,3
+701000,2024-09-07 08:54:42,treatment,mobile,new,Social,UK,1,0,0,0,0.0,6
+701001,2024-09-29 19:09:25,treatment,mobile,new,Paid Search,UK,1,0,0,0,0.0,28
+701002,2024-09-13 23:12:46,treatment,mobile,new,Social,US,1,0,0,0,0.0,12
+701003,2024-09-09 05:06:43,treatment,mobile,new,Organic,AU,1,0,0,0,0.0,8
+701004,2024-09-25 14:20:17,control,desktop,new,Email,US,1,0,0,0,0.0,24
+701005,2024-09-15 07:32:20,treatment,desktop,returning,Email,CA,1,0,0,0,0.0,14

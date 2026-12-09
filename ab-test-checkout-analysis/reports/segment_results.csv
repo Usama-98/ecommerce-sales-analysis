@@ -1,0 +1,10 @@
+dimension,segment,control_cr,treatment_cr,rel_lift_pct,p_value,n_control,n_treatment,rel_ci_low,rel_ci_high,p_holm,significant
+device,desktop,0.0732,0.0736,0.6335,0.8682,17342,17518,-6.6,8.4272,1.0,False
+device,mobile,0.0356,0.0421,18.0595,0.0001,28182,28222,8.7213,28.1999,0.0007,True
+user_type,new,0.0453,0.0481,6.2656,0.0896,31866,31899,-0.9354,13.99,0.5373,False
+user_type,returning,0.0608,0.0681,11.9934,0.0138,13658,13841,2.3273,22.5726,0.1108,False
+traffic_source,Direct,0.0447,0.0537,20.2506,0.0191,6355,6178,3.0358,40.3416,0.1339,False
+traffic_source,Email,0.0483,0.0533,10.5065,0.2231,5531,5605,-5.9074,29.7839,0.8465,False
+traffic_source,Organic,0.0517,0.0549,6.3442,0.2116,14480,14854,-3.442,17.1222,0.8465,False
+traffic_source,Paid Search,0.0503,0.0549,9.1228,0.1292,10922,10884,-2.5188,22.1548,0.6459,False
+traffic_source,Social,0.0516,0.0527,2.0931,0.7553,8236,8219,-10.3789,16.3007,1.0,False

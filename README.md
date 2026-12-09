@@ -6,6 +6,8 @@
 
 **Tools:** Python (pandas, matplotlib, seaborn) · SQL (SQLite: CTEs, window functions, views) · Jupyter · Excel
 
+> 🧪 **Also in this repo — Project 2:** [**Checkout Redesign A/B Test: Should We Ship It?**](ab-test-checkout-analysis/). Covers experiment validation, hypothesis testing, bootstrap confidence intervals and segment analysis, and ends in a ship decision worth an estimated $260K a year.
+
 ---
 
 ## 📊 Key findings
